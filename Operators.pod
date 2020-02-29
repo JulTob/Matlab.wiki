@@ -1,0 +1,393 @@
+
+
+<table width="524" cellpadding="3" cellspacing="0">
+	<col width="38">
+	<col width="300">
+	<col width="166">
+	<tr>
+		<td width="38" bgcolor="#eaeaea" style="background: #eaeaea" style="border-top: 1px solid #000000; border-bottom: none; border-left: 1px solid #000000; border-right: 1px solid #cccccc; padding-top: 0.07in; padding-bottom: 0in; padding-left: 0.06in; padding-right: 0.06in">
+			<p class="western" style="border: none; padding: 0in; font-weight: normal">
+			<br/>
+
+			</p>
+		</td>
+		<td width="300" bgcolor="#eaeaea" style="background: #eaeaea" style="border-top: 1px solid #000000; border-bottom: none; border-left: 1px solid #cccccc; border-right: 1px solid #cccccc; padding-top: 0.07in; padding-bottom: 0in; padding-left: 0.06in; padding-right: 0.06in">
+			<p class="western" style="border: none; padding: 0in">Role</p>
+		</td>
+		<td width="166" bgcolor="#eaeaea" style="background: #eaeaea" style="border-top: 1px solid #000000; border-bottom: none; border-left: 1px solid #cccccc; border-right: 1px solid #cccccc; padding-top: 0.07in; padding-bottom: 0in; padding-left: 0.06in; padding-right: 0.06in">
+			<p class="western" style="border-top: none; border-bottom: none; border-left: none; border-right: 1px solid #000000; padding: 0in">
+			More Information</p>
+		</td>
+	</tr>
+	<tr valign="top">
+		<td width="38" bgcolor="#ffffff" style="background: #ffffff" style="border-top: 1px solid #cccccc; border-bottom: none; border-left: 1px solid #404040; border-right: 1px solid #cccccc; padding-top: 0.03in; padding-bottom: 0in; padding-left: 0.06in; padding-right: 0.06in">
+			<p class="western" style="border: none; padding: 0in">+</p>
+		</td>
+		<td width="300" bgcolor="#ffffff" style="background: #ffffff" style="border-top: 1px solid #cccccc; border-bottom: none; border-left: 1px solid #cccccc; border-right: 1px solid #cccccc; padding-top: 0.03in; padding-bottom: 0in; padding-left: 0.06in; padding-right: 0.06in">
+			<p class="western" style="border: none; padding: 0in">Addition</p>
+		</td>
+		<td width="166" bgcolor="#ffffff" style="background: #ffffff" style="border-top: 1px solid #cccccc; border-bottom: none; border-left: 1px solid #cccccc; border-right: 1px solid #cccccc; padding-top: 0.03in; padding-bottom: 0in; padding-left: 0.06in; padding-right: 0.06in">
+			<p class="western" style="border-top: none; border-bottom: none; border-left: none; border-right: 1px solid #000000; padding: 0in">
+			<a href="https://es.mathworks.com/help/matlab/ref/plus.html"><font color="#1155cc"><u>plus</u></font></a></p>
+		</td>
+	</tr>
+	<tr valign="top">
+		<td width="38" bgcolor="#ffffff" style="background: #ffffff" style="border-top: 1px solid #cccccc; border-bottom: none; border-left: 1px solid #404040; border-right: 1px solid #cccccc; padding-top: 0.03in; padding-bottom: 0in; padding-left: 0.06in; padding-right: 0.06in">
+			<p class="western" style="border: none; padding: 0in">+</p>
+		</td>
+		<td width="300" bgcolor="#ffffff" style="background: #ffffff" style="border-top: 1px solid #cccccc; border-bottom: none; border-left: 1px solid #cccccc; border-right: 1px solid #cccccc; padding-top: 0.03in; padding-bottom: 0in; padding-left: 0.06in; padding-right: 0.06in">
+			<p class="western" style="border: none; padding: 0in">Unary plus</p>
+		</td>
+		<td width="166" bgcolor="#ffffff" style="background: #ffffff" style="border-top: 1px solid #cccccc; border-bottom: none; border-left: 1px solid #cccccc; border-right: 1px solid #cccccc; padding-top: 0.03in; padding-bottom: 0in; padding-left: 0.06in; padding-right: 0.06in">
+			<p class="western" style="border-top: none; border-bottom: none; border-left: none; border-right: 1px solid #000000; padding: 0in">
+			<a href="https://es.mathworks.com/help/matlab/ref/uplus.html"><font color="#1155cc"><u>uplus</u></font></a></p>
+		</td>
+	</tr>
+	<tr valign="top">
+		<td width="38" bgcolor="#ffffff" style="background: #ffffff" style="border-top: 1px solid #cccccc; border-bottom: none; border-left: 1px solid #404040; border-right: 1px solid #cccccc; padding-top: 0.03in; padding-bottom: 0in; padding-left: 0.06in; padding-right: 0.06in">
+			<p class="western" style="border: none; padding: 0in">-</p>
+		</td>
+		<td width="300" bgcolor="#ffffff" style="background: #ffffff" style="border-top: 1px solid #cccccc; border-bottom: none; border-left: 1px solid #cccccc; border-right: 1px solid #cccccc; padding-top: 0.03in; padding-bottom: 0in; padding-left: 0.06in; padding-right: 0.06in">
+			<p class="western" style="border: none; padding: 0in">Subtraction</p>
+		</td>
+		<td width="166" bgcolor="#ffffff" style="background: #ffffff" style="border-top: 1px solid #cccccc; border-bottom: none; border-left: 1px solid #cccccc; border-right: 1px solid #cccccc; padding-top: 0.03in; padding-bottom: 0in; padding-left: 0.06in; padding-right: 0.06in">
+			<p class="western" style="border-top: none; border-bottom: none; border-left: none; border-right: 1px solid #000000; padding: 0in">
+			<a href="https://es.mathworks.com/help/matlab/ref/minus.html"><font color="#1155cc"><u>minus</u></font></a></p>
+		</td>
+	</tr>
+	<tr valign="top">
+		<td width="38" bgcolor="#ffffff" style="background: #ffffff" style="border-top: 1px solid #cccccc; border-bottom: none; border-left: 1px solid #404040; border-right: 1px solid #cccccc; padding-top: 0.03in; padding-bottom: 0in; padding-left: 0.06in; padding-right: 0.06in">
+			<p class="western" style="border: none; padding: 0in">-</p>
+		</td>
+		<td width="300" bgcolor="#ffffff" style="background: #ffffff" style="border-top: 1px solid #cccccc; border-bottom: none; border-left: 1px solid #cccccc; border-right: 1px solid #cccccc; padding-top: 0.03in; padding-bottom: 0in; padding-left: 0.06in; padding-right: 0.06in">
+			<p class="western" style="border: none; padding: 0in">Unary minus</p>
+		</td>
+		<td width="166" bgcolor="#ffffff" style="background: #ffffff" style="border-top: 1px solid #cccccc; border-bottom: none; border-left: 1px solid #cccccc; border-right: 1px solid #cccccc; padding-top: 0.03in; padding-bottom: 0in; padding-left: 0.06in; padding-right: 0.06in">
+			<p class="western" style="border-top: none; border-bottom: none; border-left: none; border-right: 1px solid #000000; padding: 0in">
+			<a href="https://es.mathworks.com/help/matlab/ref/uminus.html"><font color="#1155cc"><u>uminus</u></font></a></p>
+		</td>
+	</tr>
+	<tr valign="top">
+		<td width="38" bgcolor="#ffffff" style="background: #ffffff" style="border-top: 1px solid #cccccc; border-bottom: none; border-left: 1px solid #404040; border-right: 1px solid #cccccc; padding-top: 0.03in; padding-bottom: 0in; padding-left: 0.06in; padding-right: 0.06in">
+			<p class="western" style="border: none; padding: 0in">.*</p>
+		</td>
+		<td width="300" bgcolor="#ffffff" style="background: #ffffff" style="border-top: 1px solid #cccccc; border-bottom: none; border-left: 1px solid #cccccc; border-right: 1px solid #cccccc; padding-top: 0.03in; padding-bottom: 0in; padding-left: 0.06in; padding-right: 0.06in">
+			<p class="western" style="border: none; padding: 0in">Element-wise
+			multiplication</p>
+		</td>
+		<td width="166" bgcolor="#ffffff" style="background: #ffffff" style="border-top: 1px solid #cccccc; border-bottom: none; border-left: 1px solid #cccccc; border-right: 1px solid #cccccc; padding-top: 0.03in; padding-bottom: 0in; padding-left: 0.06in; padding-right: 0.06in">
+			<p class="western" style="border-top: none; border-bottom: none; border-left: none; border-right: 1px solid #000000; padding: 0in">
+			<a href="https://es.mathworks.com/help/matlab/ref/times.html"><font color="#1155cc"><u>times</u></font></a></p>
+		</td>
+	</tr>
+	<tr valign="top">
+		<td width="38" bgcolor="#ffffff" style="background: #ffffff" style="border-top: 1px solid #cccccc; border-bottom: none; border-left: 1px solid #404040; border-right: 1px solid #cccccc; padding-top: 0.03in; padding-bottom: 0in; padding-left: 0.06in; padding-right: 0.06in">
+			<p class="western" style="border: none; padding: 0in">*</p>
+		</td>
+		<td width="300" bgcolor="#ffffff" style="background: #ffffff" style="border-top: 1px solid #cccccc; border-bottom: none; border-left: 1px solid #cccccc; border-right: 1px solid #cccccc; padding-top: 0.03in; padding-bottom: 0in; padding-left: 0.06in; padding-right: 0.06in">
+			<p class="western" style="border: none; padding: 0in">Matrix
+			multiplication</p>
+		</td>
+		<td width="166" bgcolor="#ffffff" style="background: #ffffff" style="border-top: 1px solid #cccccc; border-bottom: none; border-left: 1px solid #cccccc; border-right: 1px solid #cccccc; padding-top: 0.03in; padding-bottom: 0in; padding-left: 0.06in; padding-right: 0.06in">
+			<p class="western" style="border-top: none; border-bottom: none; border-left: none; border-right: 1px solid #000000; padding: 0in">
+			<a href="https://es.mathworks.com/help/matlab/ref/mtimes.html"><font color="#1155cc"><u>mtimes</u></font></a></p>
+		</td>
+	</tr>
+	<tr valign="top">
+		<td width="38" bgcolor="#ffffff" style="background: #ffffff" style="border-top: 1px solid #cccccc; border-bottom: none; border-left: 1px solid #404040; border-right: 1px solid #cccccc; padding-top: 0.03in; padding-bottom: 0in; padding-left: 0.06in; padding-right: 0.06in">
+			<p class="western" style="border: none; padding: 0in">./</p>
+		</td>
+		<td width="300" bgcolor="#ffffff" style="background: #ffffff" style="border-top: 1px solid #cccccc; border-bottom: none; border-left: 1px solid #cccccc; border-right: 1px solid #cccccc; padding-top: 0.03in; padding-bottom: 0in; padding-left: 0.06in; padding-right: 0.06in">
+			<p class="western" style="border: none; padding: 0in">Element-wise
+			right division</p>
+		</td>
+		<td width="166" bgcolor="#ffffff" style="background: #ffffff" style="border-top: 1px solid #cccccc; border-bottom: none; border-left: 1px solid #cccccc; border-right: 1px solid #cccccc; padding-top: 0.03in; padding-bottom: 0in; padding-left: 0.06in; padding-right: 0.06in">
+			<p class="western" style="border-top: none; border-bottom: none; border-left: none; border-right: 1px solid #000000; padding: 0in">
+			<a href="https://es.mathworks.com/help/matlab/ref/rdivide.html"><font color="#1155cc"><u>rdivide</u></font></a></p>
+		</td>
+	</tr>
+	<tr valign="top">
+		<td width="38" bgcolor="#ffffff" style="background: #ffffff" style="border-top: 1px solid #cccccc; border-bottom: none; border-left: 1px solid #404040; border-right: 1px solid #cccccc; padding-top: 0.03in; padding-bottom: 0in; padding-left: 0.06in; padding-right: 0.06in">
+			<p class="western" style="border: none; padding: 0in">/</p>
+		</td>
+		<td width="300" bgcolor="#ffffff" style="background: #ffffff" style="border-top: 1px solid #cccccc; border-bottom: none; border-left: 1px solid #cccccc; border-right: 1px solid #cccccc; padding-top: 0.03in; padding-bottom: 0in; padding-left: 0.06in; padding-right: 0.06in">
+			<p class="western" style="border: none; padding: 0in">Matrix right
+			division</p>
+		</td>
+		<td width="166" bgcolor="#ffffff" style="background: #ffffff" style="border-top: 1px solid #cccccc; border-bottom: none; border-left: 1px solid #cccccc; border-right: 1px solid #cccccc; padding-top: 0.03in; padding-bottom: 0in; padding-left: 0.06in; padding-right: 0.06in">
+			<p class="western" style="border-top: none; border-bottom: none; border-left: none; border-right: 1px solid #000000; padding: 0in">
+			<a href="https://es.mathworks.com/help/matlab/ref/mrdivide.html"><font color="#1155cc"><u>mrdivide</u></font></a></p>
+		</td>
+	</tr>
+	<tr valign="top">
+		<td width="38" bgcolor="#ffffff" style="background: #ffffff" style="border-top: 1px solid #cccccc; border-bottom: none; border-left: 1px solid #404040; border-right: 1px solid #cccccc; padding-top: 0.03in; padding-bottom: 0in; padding-left: 0.06in; padding-right: 0.06in">
+			<p class="western" style="border: none; padding: 0in">.\</p>
+		</td>
+		<td width="300" bgcolor="#ffffff" style="background: #ffffff" style="border-top: 1px solid #cccccc; border-bottom: none; border-left: 1px solid #cccccc; border-right: 1px solid #cccccc; padding-top: 0.03in; padding-bottom: 0in; padding-left: 0.06in; padding-right: 0.06in">
+			<p class="western" style="border: none; padding: 0in">Element-wise
+			left division</p>
+		</td>
+		<td width="166" bgcolor="#ffffff" style="background: #ffffff" style="border-top: 1px solid #cccccc; border-bottom: none; border-left: 1px solid #cccccc; border-right: 1px solid #cccccc; padding-top: 0.03in; padding-bottom: 0in; padding-left: 0.06in; padding-right: 0.06in">
+			<p class="western" style="border-top: none; border-bottom: none; border-left: none; border-right: 1px solid #000000; padding: 0in">
+			<a href="https://es.mathworks.com/help/matlab/ref/ldivide.html"><font color="#1155cc"><u>ldivide</u></font></a></p>
+		</td>
+	</tr>
+	<tr valign="top">
+		<td width="38" bgcolor="#ffffff" style="background: #ffffff" style="border-top: 1px solid #cccccc; border-bottom: none; border-left: 1px solid #404040; border-right: 1px solid #cccccc; padding-top: 0.03in; padding-bottom: 0in; padding-left: 0.06in; padding-right: 0.06in">
+			<p class="western" style="border: none; padding: 0in">\</p>
+		</td>
+		<td width="300" bgcolor="#ffffff" style="background: #ffffff" style="border-top: 1px solid #cccccc; border-bottom: none; border-left: 1px solid #cccccc; border-right: 1px solid #cccccc; padding-top: 0.03in; padding-bottom: 0in; padding-left: 0.06in; padding-right: 0.06in">
+			<p class="western" style="margin-bottom: 0in; border: none; padding: 0in">
+			Matrix left division</p>
+			<p class="western" style="border: none; padding: 0in">(also known
+			as backslash)</p>
+		</td>
+		<td width="166" bgcolor="#ffffff" style="background: #ffffff" style="border-top: 1px solid #cccccc; border-bottom: none; border-left: 1px solid #cccccc; border-right: 1px solid #cccccc; padding-top: 0.03in; padding-bottom: 0in; padding-left: 0.06in; padding-right: 0.06in">
+			<p class="western" style="border-top: none; border-bottom: none; border-left: none; border-right: 1px solid #000000; padding: 0in">
+			<a href="https://es.mathworks.com/help/matlab/ref/mldivide.html"><font color="#1155cc"><u>mldivide</u></font></a></p>
+		</td>
+	</tr>
+	<tr valign="top">
+		<td width="38" bgcolor="#ffffff" style="background: #ffffff" style="border-top: 1px solid #cccccc; border-bottom: none; border-left: 1px solid #404040; border-right: 1px solid #cccccc; padding-top: 0.03in; padding-bottom: 0in; padding-left: 0.06in; padding-right: 0.06in">
+			<p class="western" style="border: none; padding: 0in">.^</p>
+		</td>
+		<td width="300" bgcolor="#ffffff" style="background: #ffffff" style="border-top: 1px solid #cccccc; border-bottom: none; border-left: 1px solid #cccccc; border-right: 1px solid #cccccc; padding-top: 0.03in; padding-bottom: 0in; padding-left: 0.06in; padding-right: 0.06in">
+			<p class="western" style="border: none; padding: 0in">Element-wise
+			power</p>
+		</td>
+		<td width="166" bgcolor="#ffffff" style="background: #ffffff" style="border-top: 1px solid #cccccc; border-bottom: none; border-left: 1px solid #cccccc; border-right: 1px solid #cccccc; padding-top: 0.03in; padding-bottom: 0in; padding-left: 0.06in; padding-right: 0.06in">
+			<p class="western" style="border-top: none; border-bottom: none; border-left: none; border-right: 1px solid #000000; padding: 0in">
+			<a href="https://es.mathworks.com/help/matlab/ref/power.html"><font color="#1155cc"><u>power</u></font></a></p>
+		</td>
+	</tr>
+	<tr valign="top">
+		<td width="38" bgcolor="#ffffff" style="background: #ffffff" style="border-top: 1px solid #cccccc; border-bottom: none; border-left: 1px solid #404040; border-right: 1px solid #cccccc; padding-top: 0.03in; padding-bottom: 0in; padding-left: 0.06in; padding-right: 0.06in">
+			<p class="western" style="border: none; padding: 0in">^</p>
+		</td>
+		<td width="300" bgcolor="#ffffff" style="background: #ffffff" style="border-top: 1px solid #cccccc; border-bottom: none; border-left: 1px solid #cccccc; border-right: 1px solid #cccccc; padding-top: 0.03in; padding-bottom: 0in; padding-left: 0.06in; padding-right: 0.06in">
+			<p class="western" style="border: none; padding: 0in">Matrix power</p>
+		</td>
+		<td width="166" bgcolor="#ffffff" style="background: #ffffff" style="border-top: 1px solid #cccccc; border-bottom: none; border-left: 1px solid #cccccc; border-right: 1px solid #cccccc; padding-top: 0.03in; padding-bottom: 0in; padding-left: 0.06in; padding-right: 0.06in">
+			<p class="western" style="border-top: none; border-bottom: none; border-left: none; border-right: 1px solid #000000; padding: 0in">
+			<a href="https://es.mathworks.com/help/matlab/ref/mpower.html"><font color="#1155cc"><u>mpower</u></font></a></p>
+		</td>
+	</tr>
+	<tr valign="top">
+		<td width="38" bgcolor="#ffffff" style="background: #ffffff" style="border-top: 1px solid #cccccc; border-bottom: none; border-left: 1px solid #404040; border-right: 1px solid #cccccc; padding-top: 0.03in; padding-bottom: 0in; padding-left: 0.06in; padding-right: 0.06in">
+			<p class="western" style="border: none; padding: 0in">.'</p>
+		</td>
+		<td width="300" bgcolor="#ffffff" style="background: #ffffff" style="border-top: 1px solid #cccccc; border-bottom: none; border-left: 1px solid #cccccc; border-right: 1px solid #cccccc; padding-top: 0.03in; padding-bottom: 0in; padding-left: 0.06in; padding-right: 0.06in">
+			<p class="western" style="border: none; padding: 0in">Transpose</p>
+		</td>
+		<td width="166" bgcolor="#ffffff" style="background: #ffffff" style="border-top: 1px solid #cccccc; border-bottom: none; border-left: 1px solid #cccccc; border-right: 1px solid #cccccc; padding-top: 0.03in; padding-bottom: 0in; padding-left: 0.06in; padding-right: 0.06in">
+			<p class="western" style="border-top: none; border-bottom: none; border-left: none; border-right: 1px solid #000000; padding: 0in">
+			<a href="https://es.mathworks.com/help/matlab/ref/transpose.html"><font color="#1155cc"><u>transpose</u></font></a></p>
+		</td>
+	</tr>
+	<tr valign="top">
+		<td width="38" bgcolor="#ffffff" style="background: #ffffff" style="border-top: 1px solid #cccccc; border-bottom: none; border-left: 1px solid #404040; border-right: 1px solid #cccccc; padding-top: 0.03in; padding-bottom: 0in; padding-left: 0.06in; padding-right: 0.06in">
+			<p class="western" style="border: none; padding: 0in">'</p>
+		</td>
+		<td width="300" bgcolor="#ffffff" style="background: #ffffff" style="border-top: 1px solid #cccccc; border-bottom: none; border-left: 1px solid #cccccc; border-right: 1px solid #cccccc; padding-top: 0.03in; padding-bottom: 0in; padding-left: 0.06in; padding-right: 0.06in">
+			<p class="western" style="border: none; padding: 0in">Complex
+			conjugate transpose</p>
+		</td>
+		<td width="166" bgcolor="#ffffff" style="background: #ffffff" style="border-top: 1px solid #cccccc; border-bottom: none; border-left: 1px solid #cccccc; border-right: 1px solid #cccccc; padding-top: 0.03in; padding-bottom: 0in; padding-left: 0.06in; padding-right: 0.06in">
+			<p class="western" style="border-top: none; border-bottom: none; border-left: none; border-right: 1px solid #000000; padding: 0in">
+			<a href="https://es.mathworks.com/help/matlab/ref/ctranspose.html"><font color="#1155cc"><u>ctranspose</u></font></a></p>
+		</td>
+	</tr>
+</table>
+<p class="western" style="margin-bottom: 0in; border: none; padding: 0in; font-style: normal; font-weight: normal; line-height: 115%; text-decoration: none">
+<br/>
+
+</p>
+<h2 class="western" style="margin-bottom: 0.06in; border: none; padding: 0in; line-height: 133%"><a name="h.glgin3tjlxtr"></a>
+<font color="#3d85c6"><span style="text-decoration: none"><font face="Ubuntu Condensed, serif"><font size="6" style="font-size: 24pt"><span style="font-style: normal"><b>Relational
+Operators</b></span></font></font></span></font></h2>
+<table width="524" cellpadding="3" cellspacing="0">
+	<col width="71">
+	<col width="264">
+	<col width="169">
+	<tr>
+		<td width="71" bgcolor="#eaeaea" style="background: #eaeaea" style="border-top: 1px solid #000000; border-bottom: none; border-left: 1px solid #000000; border-right: 1px solid #cccccc; padding-top: 0.07in; padding-bottom: 0in; padding-left: 0.06in; padding-right: 0.06in">
+			<p class="western" style="border: none; padding: 0in">Symbol</p>
+		</td>
+		<td width="264" bgcolor="#eaeaea" style="background: #eaeaea" style="border-top: 1px solid #000000; border-bottom: none; border-left: 1px solid #cccccc; border-right: 1px solid #cccccc; padding-top: 0.07in; padding-bottom: 0in; padding-left: 0.06in; padding-right: 0.06in">
+			<p class="western" style="border: none; padding: 0in">Role</p>
+		</td>
+		<td width="169" bgcolor="#eaeaea" style="background: #eaeaea" style="border-top: 1px solid #000000; border-bottom: none; border-left: 1px solid #cccccc; border-right: 1px solid #cccccc; padding-top: 0.07in; padding-bottom: 0in; padding-left: 0.06in; padding-right: 0.06in">
+			<p class="western" style="border-top: none; border-bottom: none; border-left: none; border-right: 1px solid #000000; padding: 0in">
+			More Information</p>
+		</td>
+	</tr>
+	<tr valign="top">
+		<td width="71" style="border-top: 1px solid #cccccc; border-bottom: none; border-left: 1px solid #000000; border-right: 1px solid #cccccc; padding-top: 0.03in; padding-bottom: 0in; padding-left: 0.06in; padding-right: 0.06in">
+			<p class="western" style="border: none; padding: 0in">==</p>
+		</td>
+		<td width="264" style="border-top: 1px solid #cccccc; border-bottom: none; border-left: 1px solid #cccccc; border-right: 1px solid #cccccc; padding-top: 0.03in; padding-bottom: 0in; padding-left: 0.06in; padding-right: 0.06in">
+			<p class="western" style="border: none; padding: 0in">Equal to</p>
+		</td>
+		<td width="169" style="border-top: 1px solid #cccccc; border-bottom: none; border-left: 1px solid #cccccc; border-right: 1px solid #cccccc; padding-top: 0.03in; padding-bottom: 0in; padding-left: 0.06in; padding-right: 0.06in">
+			<p class="western" style="border-top: none; border-bottom: none; border-left: none; border-right: 1px solid #000000; padding: 0in">
+			<a href="https://es.mathworks.com/help/matlab/ref/eq.html"><font color="#1155cc"><u>eq</u></font></a></p>
+		</td>
+	</tr>
+	<tr valign="top">
+		<td width="71" style="border-top: 1px solid #cccccc; border-bottom: none; border-left: 1px solid #000000; border-right: 1px solid #cccccc; padding-top: 0.03in; padding-bottom: 0in; padding-left: 0.06in; padding-right: 0.06in">
+			<p class="western" style="border: none; padding: 0in">~=</p>
+		</td>
+		<td width="264" style="border-top: 1px solid #cccccc; border-bottom: none; border-left: 1px solid #cccccc; border-right: 1px solid #cccccc; padding-top: 0.03in; padding-bottom: 0in; padding-left: 0.06in; padding-right: 0.06in">
+			<p class="western" style="border: none; padding: 0in">Not equal to</p>
+		</td>
+		<td width="169" style="border-top: 1px solid #cccccc; border-bottom: none; border-left: 1px solid #cccccc; border-right: 1px solid #cccccc; padding-top: 0.03in; padding-bottom: 0in; padding-left: 0.06in; padding-right: 0.06in">
+			<p class="western" style="border-top: none; border-bottom: none; border-left: none; border-right: 1px solid #000000; padding: 0in">
+			<a href="https://es.mathworks.com/help/matlab/ref/ne.html"><font color="#1155cc"><u>ne</u></font></a></p>
+		</td>
+	</tr>
+	<tr valign="top">
+		<td width="71" style="border-top: 1px solid #cccccc; border-bottom: none; border-left: 1px solid #000000; border-right: 1px solid #cccccc; padding-top: 0.03in; padding-bottom: 0in; padding-left: 0.06in; padding-right: 0.06in">
+			<p class="western" style="border: none; padding: 0in">&gt;</p>
+		</td>
+		<td width="264" style="border-top: 1px solid #cccccc; border-bottom: none; border-left: 1px solid #cccccc; border-right: 1px solid #cccccc; padding-top: 0.03in; padding-bottom: 0in; padding-left: 0.06in; padding-right: 0.06in">
+			<p class="western" style="border: none; padding: 0in">Greater than</p>
+		</td>
+		<td width="169" style="border-top: 1px solid #cccccc; border-bottom: none; border-left: 1px solid #cccccc; border-right: 1px solid #cccccc; padding-top: 0.03in; padding-bottom: 0in; padding-left: 0.06in; padding-right: 0.06in">
+			<p class="western" style="border-top: none; border-bottom: none; border-left: none; border-right: 1px solid #000000; padding: 0in">
+			<a href="https://es.mathworks.com/help/matlab/ref/gt.html"><font color="#1155cc"><u>gt</u></font></a></p>
+		</td>
+	</tr>
+	<tr valign="top">
+		<td width="71" style="border-top: 1px solid #cccccc; border-bottom: none; border-left: 1px solid #000000; border-right: 1px solid #cccccc; padding-top: 0.03in; padding-bottom: 0in; padding-left: 0.06in; padding-right: 0.06in">
+			<p class="western" style="border: none; padding: 0in">&gt;=</p>
+		</td>
+		<td width="264" style="border-top: 1px solid #cccccc; border-bottom: none; border-left: 1px solid #cccccc; border-right: 1px solid #cccccc; padding-top: 0.03in; padding-bottom: 0in; padding-left: 0.06in; padding-right: 0.06in">
+			<p class="western" style="border: none; padding: 0in">Greater than
+			or equal to</p>
+		</td>
+		<td width="169" style="border-top: 1px solid #cccccc; border-bottom: none; border-left: 1px solid #cccccc; border-right: 1px solid #cccccc; padding-top: 0.03in; padding-bottom: 0in; padding-left: 0.06in; padding-right: 0.06in">
+			<p class="western" style="border-top: none; border-bottom: none; border-left: none; border-right: 1px solid #000000; padding: 0in">
+			<a href="https://es.mathworks.com/help/matlab/ref/ge.html"><font color="#1155cc"><u>ge</u></font></a></p>
+		</td>
+	</tr>
+	<tr valign="top">
+		<td width="71" style="border-top: 1px solid #cccccc; border-bottom: none; border-left: 1px solid #000000; border-right: 1px solid #cccccc; padding-top: 0.03in; padding-bottom: 0in; padding-left: 0.06in; padding-right: 0.06in">
+			<p class="western" style="border: none; padding: 0in">&lt;</p>
+		</td>
+		<td width="264" style="border-top: 1px solid #cccccc; border-bottom: none; border-left: 1px solid #cccccc; border-right: 1px solid #cccccc; padding-top: 0.03in; padding-bottom: 0in; padding-left: 0.06in; padding-right: 0.06in">
+			<p class="western" style="border: none; padding: 0in">Less than</p>
+		</td>
+		<td width="169" style="border-top: 1px solid #cccccc; border-bottom: none; border-left: 1px solid #cccccc; border-right: 1px solid #cccccc; padding-top: 0.03in; padding-bottom: 0in; padding-left: 0.06in; padding-right: 0.06in">
+			<p class="western" style="border-top: none; border-bottom: none; border-left: none; border-right: 1px solid #000000; padding: 0in">
+			<a href="https://es.mathworks.com/help/matlab/ref/lt.html"><font color="#1155cc"><u>lt</u></font></a></p>
+		</td>
+	</tr>
+	<tr valign="top">
+		<td width="71" style="border-top: 1px solid #cccccc; border-bottom: none; border-left: 1px solid #000000; border-right: 1px solid #cccccc; padding-top: 0.03in; padding-bottom: 0in; padding-left: 0.06in; padding-right: 0.06in">
+			<p class="western" style="border: none; padding: 0in">&lt;=</p>
+		</td>
+		<td width="264" style="border-top: 1px solid #cccccc; border-bottom: none; border-left: 1px solid #cccccc; border-right: 1px solid #cccccc; padding-top: 0.03in; padding-bottom: 0in; padding-left: 0.06in; padding-right: 0.06in">
+			<p class="western" style="border: none; padding: 0in">Less than or
+			equal to</p>
+		</td>
+		<td width="169" style="border-top: 1px solid #cccccc; border-bottom: none; border-left: 1px solid #cccccc; border-right: 1px solid #cccccc; padding-top: 0.03in; padding-bottom: 0in; padding-left: 0.06in; padding-right: 0.06in">
+			<p class="western" style="border-top: none; border-bottom: none; border-left: none; border-right: 1px solid #000000; padding: 0in">
+			<a href="https://es.mathworks.com/help/matlab/ref/le.html"><font color="#1155cc"><u>le</u></font></a></p>
+		</td>
+	</tr>
+</table>
+<p class="western" style="margin-bottom: 0in; border: none; padding: 0in; font-style: normal; font-weight: normal; line-height: 115%; text-decoration: none">
+<br/>
+
+</p>
+<h2 class="western" style="margin-bottom: 0.06in; border: none; padding: 0in; line-height: 133%"><a name="h.e32nip4lcj4z"></a>
+<font color="#3d85c6"><span style="text-decoration: none"><font face="Ubuntu Condensed, serif"><font size="6" style="font-size: 24pt"><span style="font-style: normal"><b>Logical
+Operators</b></span></font></font></span></font></h2>
+<table width="524" cellpadding="3" cellspacing="0">
+	<col width="68">
+	<col width="267">
+	<col width="169">
+	<tr>
+		<td width="68" bgcolor="#eaeaea" style="background: #eaeaea" style="border-top: 1px solid #000000; border-bottom: none; border-left: 1px solid #000000; border-right: 1px solid #cccccc; padding-top: 0.07in; padding-bottom: 0in; padding-left: 0.06in; padding-right: 0.06in">
+			<p class="western" style="border: none; padding: 0in">Symbol</p>
+		</td>
+		<td width="267" bgcolor="#eaeaea" style="background: #eaeaea" style="border-top: 1px solid #000000; border-bottom: none; border-left: 1px solid #cccccc; border-right: 1px solid #cccccc; padding-top: 0.07in; padding-bottom: 0in; padding-left: 0.06in; padding-right: 0.06in">
+			<p class="western" style="border: none; padding: 0in">Role</p>
+		</td>
+		<td width="169" bgcolor="#eaeaea" style="background: #eaeaea" style="border-top: 1px solid #000000; border-bottom: none; border-left: 1px solid #cccccc; border-right: 1px solid #cccccc; padding-top: 0.07in; padding-bottom: 0in; padding-left: 0.06in; padding-right: 0.06in">
+			<p class="western" style="border-top: none; border-bottom: none; border-left: none; border-right: 1px solid #000000; padding: 0in">
+			More Information</p>
+		</td>
+	</tr>
+	<tr valign="top">
+		<td width="68" style="border-top: 1px solid #cccccc; border-bottom: none; border-left: 1px solid #000000; border-right: 1px solid #cccccc; padding-top: 0.03in; padding-bottom: 0in; padding-left: 0.06in; padding-right: 0.06in">
+			<p class="western" style="border: none; padding: 0in">&amp;</p>
+		</td>
+		<td width="267" style="border-top: 1px solid #cccccc; border-bottom: none; border-left: 1px solid #cccccc; border-right: 1px solid #cccccc; padding-top: 0.03in; padding-bottom: 0in; padding-left: 0.06in; padding-right: 0.06in">
+			<p class="western" style="border: none; padding: 0in">Logical AND</p>
+		</td>
+		<td width="169" style="border-top: 1px solid #cccccc; border-bottom: none; border-left: 1px solid #cccccc; border-right: 1px solid #cccccc; padding-top: 0.03in; padding-bottom: 0in; padding-left: 0.06in; padding-right: 0.06in">
+			<p class="western" style="border-top: none; border-bottom: none; border-left: none; border-right: 1px solid #000000; padding: 0in">
+			<a href="https://es.mathworks.com/help/matlab/ref/and.html"><font color="#1155cc"><u>and</u></font></a></p>
+		</td>
+	</tr>
+	<tr valign="top">
+		<td width="68" style="border-top: 1px solid #cccccc; border-bottom: none; border-left: 1px solid #000000; border-right: 1px solid #cccccc; padding-top: 0.03in; padding-bottom: 0in; padding-left: 0.06in; padding-right: 0.06in">
+			<p class="western" style="border: none; padding: 0in">|</p>
+		</td>
+		<td width="267" style="border-top: 1px solid #cccccc; border-bottom: none; border-left: 1px solid #cccccc; border-right: 1px solid #cccccc; padding-top: 0.03in; padding-bottom: 0in; padding-left: 0.06in; padding-right: 0.06in">
+			<p class="western" style="border: none; padding: 0in">Logical OR</p>
+		</td>
+		<td width="169" style="border-top: 1px solid #cccccc; border-bottom: none; border-left: 1px solid #cccccc; border-right: 1px solid #cccccc; padding-top: 0.03in; padding-bottom: 0in; padding-left: 0.06in; padding-right: 0.06in">
+			<p class="western" style="border-top: none; border-bottom: none; border-left: none; border-right: 1px solid #000000; padding: 0in">
+			<a href="https://es.mathworks.com/help/matlab/ref/or.html"><font color="#1155cc"><u>or</u></font></a></p>
+		</td>
+	</tr>
+	<tr valign="top">
+		<td width="68" style="border-top: 1px solid #cccccc; border-bottom: none; border-left: 1px solid #000000; border-right: 1px solid #cccccc; padding-top: 0.03in; padding-bottom: 0in; padding-left: 0.06in; padding-right: 0.06in">
+			<p class="western" style="border: none; padding: 0in">&amp;&amp;</p>
+		</td>
+		<td width="267" style="border-top: 1px solid #cccccc; border-bottom: none; border-left: 1px solid #cccccc; border-right: 1px solid #cccccc; padding-top: 0.03in; padding-bottom: 0in; padding-left: 0.06in; padding-right: 0.06in">
+			<p class="western" style="border: none; padding: 0in">Logical AND
+			(with short-circuiting)</p>
+		</td>
+		<td width="169" style="border-top: 1px solid #cccccc; border-bottom: none; border-left: 1px solid #cccccc; border-right: 1px solid #cccccc; padding-top: 0.03in; padding-bottom: 0in; padding-left: 0.06in; padding-right: 0.06in">
+			<p class="western" style="border-top: none; border-bottom: none; border-left: none; border-right: 1px solid #000000; padding: 0in">
+			<font color="#1155cc"><u><a href="https://es.mathworks.com/help/matlab/ref/logicaloperatorsshortcircuit.html">Logical</a><a href="https://es.mathworks.com/help/matlab/ref/logicaloperatorsshortcircuit.html">
+			</a><a href="https://es.mathworks.com/help/matlab/ref/logicaloperatorsshortcircuit.html">Operators</a><a href="https://es.mathworks.com/help/matlab/ref/logicaloperatorsshortcircuit.html">:
+			</a><a href="https://es.mathworks.com/help/matlab/ref/logicaloperatorsshortcircuit.html">Short</a><a href="https://es.mathworks.com/help/matlab/ref/logicaloperatorsshortcircuit.html">-</a><a href="https://es.mathworks.com/help/matlab/ref/logicaloperatorsshortcircuit.html">Circuit</a><a href="https://es.mathworks.com/help/matlab/ref/logicaloperatorsshortcircuit.html">
+			&amp;&amp; ||</a></u></font></p>
+		</td>
+	</tr>
+	<tr valign="top">
+		<td width="68" style="border-top: 1px solid #cccccc; border-bottom: none; border-left: 1px solid #000000; border-right: 1px solid #cccccc; padding-top: 0.03in; padding-bottom: 0in; padding-left: 0.06in; padding-right: 0.06in">
+			<p class="western" style="border: none; padding: 0in">||</p>
+		</td>
+		<td width="267" style="border-top: 1px solid #cccccc; border-bottom: none; border-left: 1px solid #cccccc; border-right: 1px solid #cccccc; padding-top: 0.03in; padding-bottom: 0in; padding-left: 0.06in; padding-right: 0.06in">
+			<p class="western" style="border: none; padding: 0in">Logical OR
+			(with short-circuiting)</p>
+		</td>
+		<td width="169" style="border-top: 1px solid #cccccc; border-bottom: none; border-left: 1px solid #cccccc; border-right: 1px solid #cccccc; padding-top: 0.07in; padding-bottom: 0in; padding-left: 0.07in; padding-right: 0.07in">
+			<p class="western" style="border-top: none; border-bottom: none; border-left: none; border-right: 1px solid #000000; padding: 0in; font-weight: normal">
+			<br/>
+
+			</p>
+		</td>
+	</tr>
+	<tr valign="top">
+		<td width="68" style="border-top: 1px solid #cccccc; border-bottom: none; border-left: 1px solid #000000; border-right: 1px solid #cccccc; padding-top: 0.03in; padding-bottom: 0in; padding-left: 0.06in; padding-right: 0.06in">
+			<p class="western" style="border: none; padding: 0in">~</p>
+		</td>
+		<td width="267" style="border-top: 1px solid #cccccc; border-bottom: none; border-left: 1px solid #cccccc; border-right: 1px solid #cccccc; padding-top: 0.03in; padding-bottom: 0in; padding-left: 0.06in; padding-right: 0.06in">
+			<p class="western" style="border: none; padding: 0in">Logical NOT</p>
+		</td>
+		<td width="169" style="border-top: 1px solid #cccccc; border-bottom: none; border-left: 1px solid #cccccc; border-right: 1px solid #cccccc; padding-top: 0.03in; padding-bottom: 0in; padding-left: 0.06in; padding-right: 0.06in">
+			<p class="western" style="border-top: none; border-bottom: none; border-left: none; border-right: 1px solid #000000; padding: 0in">
+			<a href="https://es.mathworks.com/help/matlab/ref/not.html"><font color="#1155cc"><u>not</u></font></a></p>
+		</td>
+	</tr>
+</table>
+<p class="western" style="margin-bottom: 0in; border: none; padding: 0in; font-style: normal; font-weight: normal; line-height: 115%; text-decoration: none">
+<br/>
+
+</p>
