@@ -1,0 +1,859 @@
+
+<h2 class="western" style="margin-bottom: 0.06in; border: none; padding: 0in; line-height: 133%"><a name="h.6tr63e9jmqo7"></a>
+<font color="#3d85c6"><span style="text-decoration: none"><font face="Ubuntu Condensed, serif"><font size="6" style="font-size: 24pt"><span style="font-style: normal"><b>Special
+Characters</b></span></font></font></span></font></h2>
+<table width="602" cellpadding="3" cellspacing="0">
+	<col width="29">
+	<col width="55">
+	<col width="90">
+	<col width="200">
+	<col width="196">
+	<tr>
+		<td width="29" bgcolor="#eaeaea" style="background: #eaeaea" style="border-top: 1px solid #000000; border-bottom: none; border-left: 1px solid #000000; border-right: 1px solid #cccccc; padding-top: 0.07in; padding-bottom: 0in; padding-left: 0.06in; padding-right: 0.06in">
+			<p class="western" style="border: none; padding: 0in"><font size="2" style="font-size: 10pt">Symbol</font></p>
+		</td>
+		<td width="55" bgcolor="#eaeaea" style="background: #eaeaea" style="border-top: 1px solid #000000; border-bottom: none; border-left: 1px solid #cccccc; border-right: 1px solid #cccccc; padding-top: 0.07in; padding-bottom: 0in; padding-left: 0.06in; padding-right: 0.06in">
+			<p class="western" style="border: none; padding: 0in"><font size="2" style="font-size: 10pt">Symbol
+			Name</font></p>
+		</td>
+		<td width="90" bgcolor="#eaeaea" style="background: #eaeaea" style="border-top: 1px solid #000000; border-bottom: none; border-left: 1px solid #cccccc; border-right: 1px solid #cccccc; padding-top: 0.07in; padding-bottom: 0in; padding-left: 0.06in; padding-right: 0.06in">
+			<p class="western" style="border: none; padding: 0in"><font size="2" style="font-size: 10pt">Role</font></p>
+		</td>
+		<td width="200" bgcolor="#eaeaea" style="background: #eaeaea" style="border-top: 1px solid #000000; border-bottom: none; border-left: 1px solid #cccccc; border-right: 1px solid #cccccc; padding-top: 0.07in; padding-bottom: 0in; padding-left: 0.06in; padding-right: 0.06in">
+			<p class="western" style="border: none; padding: 0in"><font size="2" style="font-size: 10pt">Description</font></p>
+		</td>
+		<td width="196" bgcolor="#eaeaea" style="background: #eaeaea" style="border-top: 1px solid #000000; border-bottom: none; border-left: 1px solid #cccccc; border-right: 1px solid #cccccc; padding-top: 0.07in; padding-bottom: 0in; padding-left: 0.06in; padding-right: 0.06in">
+			<p class="western" style="border-top: none; border-bottom: none; border-left: none; border-right: 1px solid #000000; padding: 0in">
+			<font size="2" style="font-size: 10pt">Examples</font></p>
+		</td>
+	</tr>
+	<tr valign="top">
+		<td width="29" bgcolor="#ffffff" style="background: #ffffff" style="border-top: 1px solid #cccccc; border-bottom: none; border-left: 1px solid #000000; border-right: 1px solid #cccccc; padding-top: 0.03in; padding-bottom: 0in; padding-left: 0.06in; padding-right: 0.06in">
+			<p class="western" style="border: none; padding: 0in"><font size="2" style="font-size: 10pt">@</font></p>
+		</td>
+		<td width="55" bgcolor="#ffffff" style="background: #ffffff" style="border-top: 1px solid #cccccc; border-bottom: none; border-left: 1px solid #cccccc; border-right: 1px solid #cccccc; padding-top: 0.03in; padding-bottom: 0in; padding-left: 0.06in; padding-right: 0.06in">
+			<p class="western" style="border: none; padding: 0in"><font size="2" style="font-size: 10pt">At
+			symbol</font></p>
+		</td>
+		<td width="90" bgcolor="#ffffff" style="background: #ffffff" style="border-top: 1px solid #cccccc; border-bottom: none; border-left: 1px solid #cccccc; border-right: 1px solid #cccccc; padding-top: 0.03in; padding-bottom: 0in; padding-left: 0.06in; padding-right: 0.06in">
+			<p class="western" style="border: none; padding: 0in"><font size="2" style="font-size: 10pt">Function
+			handle construction and reference</font></p>
+		</td>
+		<td width="200" bgcolor="#ffffff" style="background: #ffffff" style="border-top: 1px solid #cccccc; border-bottom: none; border-left: 1px solid #cccccc; border-right: 1px solid #cccccc; padding-top: 0.03in; padding-bottom: 0in; padding-left: 0.06in; padding-right: 0.06in">
+			<p class="western" style="margin-bottom: 0in; border: none; padding: 0in">
+			<font size="2" style="font-size: 10pt">The @ symbol forms a handle
+			to either the named function that follows the @ sign, or to the
+			anonymous function that follows the @ sign.</font></p>
+			<ol>
+				<li/>
+<p class="western" style="border: none; padding: 0in"><font color="#1155cc"><font size="2" style="font-size: 10pt"><u><a href="https://es.mathworks.com/help/matlab/matlab_prog/creating-a-function-handle.html">Create</a><a href="https://es.mathworks.com/help/matlab/matlab_prog/creating-a-function-handle.html">
+				</a><a href="https://es.mathworks.com/help/matlab/matlab_prog/creating-a-function-handle.html">Function</a><a href="https://es.mathworks.com/help/matlab/matlab_prog/creating-a-function-handle.html">
+				</a><a href="https://es.mathworks.com/help/matlab/matlab_prog/creating-a-function-handle.html">Handle</a></u></font></font></p>
+			</ol>
+		</td>
+		<td width="196" bgcolor="#ffffff" style="background: #ffffff" style="border-top: 1px solid #cccccc; border-bottom: none; border-left: 1px solid #cccccc; border-right: 1px solid #cccccc; padding-top: 0.03in; padding-bottom: 0in; padding-left: 0.06in; padding-right: 0.06in">
+			<p class="western" style="margin-bottom: 0in; border: none; padding: 0in">
+			<font size="2" style="font-size: 10pt">Create a function handle to
+			a named function:</font></p>
+			<p class="western" style="margin-bottom: 0in; border: none; padding: 0in">
+			<font size="2" style="font-size: 10pt">fhandle = @myfun</font></p>
+			<p class="western" style="margin-bottom: 0in; border: none; padding: 0in">
+			<font size="2" style="font-size: 10pt">Create a function handle to
+			an anonymous function:</font></p>
+			<p class="western" style="border-top: none; border-bottom: none; border-left: none; border-right: 1px solid #000000; padding: 0in">
+			<font size="2" style="font-size: 10pt">fhandle = @(x,y) x.^2 +
+			y.^2;</font></p>
+		</td>
+	</tr>
+	<tr valign="top">
+		<td width="29" bgcolor="#ffffff" style="background: #ffffff" style="border-top: 1px solid #cccccc; border-bottom: none; border-left: 1px solid #000000; border-right: 1px solid #cccccc; padding-top: 0.03in; padding-bottom: 0in; padding-left: 0.06in; padding-right: 0.06in">
+			<p class="western" style="border: none; padding: 0in"><font size="2" style="font-size: 10pt">.</font></p>
+		</td>
+		<td width="55" bgcolor="#ffffff" style="background: #ffffff" style="border-top: 1px solid #cccccc; border-bottom: none; border-left: 1px solid #cccccc; border-right: 1px solid #cccccc; padding-top: 0.03in; padding-bottom: 0in; padding-left: 0.06in; padding-right: 0.06in">
+			<p class="western" style="border: none; padding: 0in"><font size="2" style="font-size: 10pt">Period
+			or dot</font></p>
+		</td>
+		<td width="90" bgcolor="#ffffff" style="background: #ffffff" style="border-top: 1px solid #cccccc; border-bottom: none; border-left: 1px solid #cccccc; border-right: 1px solid #cccccc; padding-top: 0.03in; padding-bottom: 0in; padding-left: 0.06in; padding-right: 0.06in">
+			<p class="western" style="margin-bottom: 0in; border: none; padding: 0in">
+			<font size="2" style="font-size: 10pt">Decimal point</font></p>
+			<p class="western" style="margin-bottom: 0in; border: none; padding: 0in">
+			<font size="2" style="font-size: 10pt">Element-wise operations</font></p>
+			<p class="western" style="margin-bottom: 0in; border: none; padding: 0in">
+			<font size="2" style="font-size: 10pt">Structure field access</font></p>
+			<p class="western" style="border: none; padding: 0in"><font size="2" style="font-size: 10pt">Object
+			property or method specifier</font></p>
+		</td>
+		<td width="200" bgcolor="#ffffff" style="background: #ffffff" style="border-top: 1px solid #cccccc; border-bottom: none; border-left: 1px solid #cccccc; border-right: 1px solid #cccccc; padding-top: 0.03in; padding-bottom: 0in; padding-left: 0.06in; padding-right: 0.06in">
+			<p class="western" style="margin-bottom: 0in; border: none; padding: 0in">
+			<font size="2" style="font-size: 10pt">The period character
+			separates the integral and fractional parts of a number, such as
+			3.1415. MATLAB operators that contain a period always work
+			element-wise. The period character also enables you to access the
+			fields in a structure, as well as the properties and methods of an
+			object.</font></p>
+			<ol>
+				<li/>
+<p class="western" style="margin-bottom: 0in; border: none; padding: 0in">
+				<font color="#1155cc"><font size="2" style="font-size: 10pt"><u><a href="https://es.mathworks.com/help/matlab/matlab_prog/array-vs-matrix-operations.html">Array</a><a href="https://es.mathworks.com/help/matlab/matlab_prog/array-vs-matrix-operations.html">
+				</a><a href="https://es.mathworks.com/help/matlab/matlab_prog/array-vs-matrix-operations.html">vs</a><a href="https://es.mathworks.com/help/matlab/matlab_prog/array-vs-matrix-operations.html">.
+				</a><a href="https://es.mathworks.com/help/matlab/matlab_prog/array-vs-matrix-operations.html">Matrix</a><a href="https://es.mathworks.com/help/matlab/matlab_prog/array-vs-matrix-operations.html">
+				</a><a href="https://es.mathworks.com/help/matlab/matlab_prog/array-vs-matrix-operations.html">Operations</a></u></font></font></p>
+				<li/>
+<p class="western" style="margin-bottom: 0in; border: none; padding: 0in">
+				<a href="https://es.mathworks.com/help/matlab/structures.html"><font color="#1155cc"><font size="2" style="font-size: 10pt"><u>Structures</u></font></font></a></p>
+				<li/>
+<p class="western" style="border: none; padding: 0in"><font color="#1155cc"><font size="2" style="font-size: 10pt"><u><a href="https://es.mathworks.com/help/matlab/creating_plots/access-and-modify-property-values.html">Access</a><a href="https://es.mathworks.com/help/matlab/creating_plots/access-and-modify-property-values.html">
+				</a><a href="https://es.mathworks.com/help/matlab/creating_plots/access-and-modify-property-values.html">Property</a><a href="https://es.mathworks.com/help/matlab/creating_plots/access-and-modify-property-values.html">
+				</a><a href="https://es.mathworks.com/help/matlab/creating_plots/access-and-modify-property-values.html">Values</a></u></font></font></p>
+			</ol>
+		</td>
+		<td width="196" bgcolor="#ffffff" style="background: #ffffff" style="border-top: 1px solid #cccccc; border-bottom: none; border-left: 1px solid #cccccc; border-right: 1px solid #cccccc; padding-top: 0.03in; padding-bottom: 0in; padding-left: 0.06in; padding-right: 0.06in">
+			<p class="western" style="margin-bottom: 0in; border: none; padding: 0in">
+			<font size="2" style="font-size: 10pt">Decimal point:</font></p>
+			<p class="western" style="margin-bottom: 0in; border: none; padding: 0in">
+			<font size="2" style="font-size: 10pt">102.5543</font></p>
+			<p class="western" style="margin-bottom: 0in; border: none; padding: 0in">
+			<font size="2" style="font-size: 10pt">Element-wise operations:</font></p>
+			<p class="western" style="margin-bottom: 0in; border: none; padding: 0in">
+			<font size="2" style="font-size: 10pt">A.*B</font><br/>
+<font size="2" style="font-size: 10pt">A.^2</font></p>
+			<p class="western" style="margin-bottom: 0in; border: none; padding: 0in">
+			<font size="2" style="font-size: 10pt">Structure field access:</font></p>
+			<p class="western" style="margin-bottom: 0in; border: none; padding: 0in">
+			<font size="2" style="font-size: 10pt">myStruct.f1</font></p>
+			<p class="western" style="margin-bottom: 0in; border: none; padding: 0in">
+			<font size="2" style="font-size: 10pt">Object property specifier:</font></p>
+			<p class="western" style="border-top: none; border-bottom: none; border-left: none; border-right: 1px solid #000000; padding: 0in">
+			<font size="2" style="font-size: 10pt">myObj.PropertyName</font></p>
+		</td>
+	</tr>
+	<tr valign="top">
+		<td width="29" bgcolor="#ffffff" style="background: #ffffff" style="border-top: 1px solid #cccccc; border-bottom: none; border-left: 1px solid #000000; border-right: 1px solid #cccccc; padding-top: 0.03in; padding-bottom: 0in; padding-left: 0.06in; padding-right: 0.06in">
+			<p class="western" style="border: none; padding: 0in"><font size="2" style="font-size: 10pt">...</font></p>
+		</td>
+		<td width="55" bgcolor="#ffffff" style="background: #ffffff" style="border-top: 1px solid #cccccc; border-bottom: none; border-left: 1px solid #cccccc; border-right: 1px solid #cccccc; padding-top: 0.03in; padding-bottom: 0in; padding-left: 0.06in; padding-right: 0.06in">
+			<p class="western" style="border: none; padding: 0in"><font size="2" style="font-size: 10pt">Dot
+			dot dot or ellipsis</font></p>
+		</td>
+		<td width="90" bgcolor="#ffffff" style="background: #ffffff" style="border-top: 1px solid #cccccc; border-bottom: none; border-left: 1px solid #cccccc; border-right: 1px solid #cccccc; padding-top: 0.03in; padding-bottom: 0in; padding-left: 0.06in; padding-right: 0.06in">
+			<p class="western" style="border: none; padding: 0in"><font size="2" style="font-size: 10pt">Line
+			continuation</font></p>
+		</td>
+		<td width="200" bgcolor="#ffffff" style="background: #ffffff" style="border-top: 1px solid #cccccc; border-bottom: none; border-left: 1px solid #cccccc; border-right: 1px solid #cccccc; padding-top: 0.03in; padding-bottom: 0in; padding-left: 0.06in; padding-right: 0.06in">
+			<p class="western" style="margin-bottom: 0in; border: none; padding: 0in">
+			Three or more periods at the end of a line continues the current
+			command on the next line. If three or more periods occur before
+			the end of a line, then MATLAB ignores the rest of the line and
+			continues to the next line. This effectively makes a comment out
+			of anything on the current line that follows the three periods.</p>
+			<p class="western" style="margin-bottom: 0in; border: none; padding: 0in">
+			Note</p>
+			<p class="western" style="margin-bottom: 0in; border: none; padding: 0in">
+			MATLAB interprets the ellipsis as a space character. Therefore,
+			multi-line commands must be valid as a single line with the
+			ellipsis replaced by a space character.</p>
+			<ol>
+				<li/>
+<p class="western" style="border: none; padding: 0in"><font color="#1155cc"><u><a href="https://es.mathworks.com/help/matlab/matlab_prog/continue-long-statements-on-multiple-lines.html">Continue</a><a href="https://es.mathworks.com/help/matlab/matlab_prog/continue-long-statements-on-multiple-lines.html">
+				</a><a href="https://es.mathworks.com/help/matlab/matlab_prog/continue-long-statements-on-multiple-lines.html">Long</a><a href="https://es.mathworks.com/help/matlab/matlab_prog/continue-long-statements-on-multiple-lines.html">
+				</a><a href="https://es.mathworks.com/help/matlab/matlab_prog/continue-long-statements-on-multiple-lines.html">Statements</a><a href="https://es.mathworks.com/help/matlab/matlab_prog/continue-long-statements-on-multiple-lines.html">
+				</a><a href="https://es.mathworks.com/help/matlab/matlab_prog/continue-long-statements-on-multiple-lines.html">on</a><a href="https://es.mathworks.com/help/matlab/matlab_prog/continue-long-statements-on-multiple-lines.html">
+				</a><a href="https://es.mathworks.com/help/matlab/matlab_prog/continue-long-statements-on-multiple-lines.html">Multiple</a><a href="https://es.mathworks.com/help/matlab/matlab_prog/continue-long-statements-on-multiple-lines.html">
+				</a><a href="https://es.mathworks.com/help/matlab/matlab_prog/continue-long-statements-on-multiple-lines.html">Lines</a></u></font></p>
+			</ol>
+		</td>
+		<td width="196" bgcolor="#ffffff" style="background: #ffffff" style="border-top: 1px solid #cccccc; border-bottom: none; border-left: 1px solid #cccccc; border-right: 1px solid #cccccc; padding-top: 0.03in; padding-bottom: 0in; padding-left: 0.06in; padding-right: 0.06in">
+			<p class="western" style="margin-bottom: 0in; border: none; padding: 0in">
+			Continue a function call on the next line:</p>
+			<p class="western" style="margin-bottom: 0in; border: none; padding: 0in">
+			sprintf(['The current value '...<br/>
+'of %s is %d'],vname,value)</p>
+			<p class="western" style="margin-bottom: 0in; border: none; padding: 0in">
+			Break a character vector up on multiple lines and concatenate the
+			lines together:</p>
+			<p class="western" style="margin-bottom: 0in; border: none; padding: 0in">
+			S = ['If three or more periods occur before the '...<br/>
+    'end
+			of a line, then the rest of that line is ' ...<br/>
+    'ignored
+			and MATLAB continues to the next line']</p>
+			<p class="western" style="margin-bottom: 0in; border: none; padding: 0in">
+			To comment out one line in a multiline command, use ... at the
+			beginning of the line to ensure that the command remains complete.
+			If you use % to comment out a line it produces an error:</p>
+			<p class="western" style="margin-bottom: 0in; border: none; padding: 0in">
+			y = 1 +...<br/>
+    2 +...<br/>
+  % 3 +...<br/>
+    4;</p>
+			<p class="western" style="margin-bottom: 0in; border: none; padding: 0in">
+			However, this code runs properly since the third line does not
+			produce a gap in the command:</p>
+			<p class="western" style="border-top: none; border-bottom: none; border-left: none; border-right: 1px solid #000000; padding: 0in">
+			y = 1 +...<br/>
+    2 +...<br/>
+... 3 +...<br/>
+    4;</p>
+		</td>
+	</tr>
+	<tr valign="top">
+		<td width="29" bgcolor="#ffffff" style="background: #ffffff" style="border-top: 1px solid #cccccc; border-bottom: none; border-left: 1px solid #000000; border-right: 1px solid #cccccc; padding-top: 0.03in; padding-bottom: 0in; padding-left: 0.06in; padding-right: 0.06in">
+			<p class="western" style="border: none; padding: 0in">,</p>
+		</td>
+		<td width="55" bgcolor="#ffffff" style="background: #ffffff" style="border-top: 1px solid #cccccc; border-bottom: none; border-left: 1px solid #cccccc; border-right: 1px solid #cccccc; padding-top: 0.03in; padding-bottom: 0in; padding-left: 0.06in; padding-right: 0.06in">
+			<p class="western" style="border: none; padding: 0in">Comma</p>
+		</td>
+		<td width="90" bgcolor="#ffffff" style="background: #ffffff" style="border-top: 1px solid #cccccc; border-bottom: none; border-left: 1px solid #cccccc; border-right: 1px solid #cccccc; padding-top: 0.03in; padding-bottom: 0in; padding-left: 0.06in; padding-right: 0.06in">
+			<p class="western" style="border: none; padding: 0in">Separator</p>
+		</td>
+		<td width="200" bgcolor="#ffffff" style="background: #ffffff" style="border-top: 1px solid #cccccc; border-bottom: none; border-left: 1px solid #cccccc; border-right: 1px solid #cccccc; padding-top: 0.03in; padding-bottom: 0in; padding-left: 0.06in; padding-right: 0.06in">
+			<p class="western" style="margin-bottom: 0in; border: none; padding: 0in">
+			Use commas to separate row elements in an array, array subscripts,
+			function input and output arguments, and commands entered on the
+			same line.</p>
+			<ol>
+				<li/>
+<p class="western" style="border: none; padding: 0in"><a href="https://es.mathworks.com/help/matlab/ref/horzcat.html"><font color="#1155cc"><u>horzcat</u></font></a></p>
+			</ol>
+		</td>
+		<td width="196" bgcolor="#ffffff" style="background: #ffffff" style="border-top: 1px solid #cccccc; border-bottom: none; border-left: 1px solid #cccccc; border-right: 1px solid #cccccc; padding-top: 0.03in; padding-bottom: 0in; padding-left: 0.06in; padding-right: 0.06in">
+			<p class="western" style="margin-bottom: 0in; border: none; padding: 0in">
+			Separate row elements to create an array:</p>
+			<p class="western" style="margin-bottom: 0in; border: none; padding: 0in">
+			A = [12,13; 14,15]</p>
+			<p class="western" style="margin-bottom: 0in; border: none; padding: 0in">
+			Separate subscripts:</p>
+			<p class="western" style="margin-bottom: 0in; border: none; padding: 0in">
+			A(1,2)</p>
+			<p class="western" style="margin-bottom: 0in; border: none; padding: 0in">
+			Separate input and output arguments in function calls:</p>
+			<p class="western" style="margin-bottom: 0in; border: none; padding: 0in">
+			[Y,I] = max(A,[],2)</p>
+			<p class="western" style="margin-bottom: 0in; border: none; padding: 0in">
+			Separate multiple commands on the same line (showing output):</p>
+			<p class="western" style="border-top: none; border-bottom: none; border-left: none; border-right: 1px solid #000000; padding: 0in">
+			figure, plot(sin(-pi:0.1:pi)), grid on</p>
+		</td>
+	</tr>
+	<tr valign="top">
+		<td width="29" bgcolor="#ffffff" style="background: #ffffff" style="border-top: 1px solid #cccccc; border-bottom: none; border-left: 1px solid #000000; border-right: 1px solid #cccccc; padding-top: 0.03in; padding-bottom: 0in; padding-left: 0.06in; padding-right: 0.06in">
+			<p class="western" style="border: none; padding: 0in">:</p>
+		</td>
+		<td width="55" bgcolor="#ffffff" style="background: #ffffff" style="border-top: 1px solid #cccccc; border-bottom: none; border-left: 1px solid #cccccc; border-right: 1px solid #cccccc; padding-top: 0.03in; padding-bottom: 0in; padding-left: 0.06in; padding-right: 0.06in">
+			<p class="western" style="border: none; padding: 0in">Colon</p>
+		</td>
+		<td width="90" bgcolor="#ffffff" style="background: #ffffff" style="border-top: 1px solid #cccccc; border-bottom: none; border-left: 1px solid #cccccc; border-right: 1px solid #cccccc; padding-top: 0.03in; padding-bottom: 0in; padding-left: 0.06in; padding-right: 0.06in">
+			<ol>
+				<li/>
+<p class="western" style="margin-bottom: 0in; border: none; padding: 0in">
+				Vector creation</p>
+				<li/>
+<p class="western" style="margin-bottom: 0in; border: none; padding: 0in">
+				Indexing</p>
+				<li/>
+<p class="western" style="border: none; padding: 0in">For-loop
+				iteration</p>
+			</ol>
+		</td>
+		<td width="200" bgcolor="#ffffff" style="background: #ffffff" style="border-top: 1px solid #cccccc; border-bottom: none; border-left: 1px solid #cccccc; border-right: 1px solid #cccccc; padding-top: 0.03in; padding-bottom: 0in; padding-left: 0.06in; padding-right: 0.06in">
+			<p class="western" style="margin-bottom: 0in; border: none; padding: 0in">
+			Use the colon operator to create regularly spaced vectors, index
+			into arrays, and define the bounds of a forloop.</p>
+			<ol>
+				<li/>
+<p class="western" style="margin-bottom: 0in; border: none; padding: 0in">
+				<a href="https://es.mathworks.com/help/matlab/ref/colon.html"><font color="#1155cc"><u>colon</u></font></a></p>
+				<li/>
+<p class="western" style="border: none; padding: 0in"><font color="#1155cc"><u><a href="https://es.mathworks.com/help/matlab/math/creating-and-concatenating-matrices.html">Creating</a><a href="https://es.mathworks.com/help/matlab/math/creating-and-concatenating-matrices.html">
+				</a><a href="https://es.mathworks.com/help/matlab/math/creating-and-concatenating-matrices.html">and</a><a href="https://es.mathworks.com/help/matlab/math/creating-and-concatenating-matrices.html">
+				</a><a href="https://es.mathworks.com/help/matlab/math/creating-and-concatenating-matrices.html">Concatenating</a><a href="https://es.mathworks.com/help/matlab/math/creating-and-concatenating-matrices.html">
+				</a><a href="https://es.mathworks.com/help/matlab/math/creating-and-concatenating-matrices.html">Matrices</a></u></font></p>
+			</ol>
+		</td>
+		<td width="196" bgcolor="#ffffff" style="background: #ffffff" style="border-top: 1px solid #cccccc; border-bottom: none; border-left: 1px solid #cccccc; border-right: 1px solid #cccccc; padding-top: 0.03in; padding-bottom: 0in; padding-left: 0.06in; padding-right: 0.06in">
+			<p class="western" style="margin-bottom: 0in; border: none; padding: 0in">
+			Create a vector:</p>
+			<p class="western" style="margin-bottom: 0in; border: none; padding: 0in">
+			x = 1:10</p>
+			<p class="western" style="margin-bottom: 0in; border: none; padding: 0in">
+			Create a vector that increments by 3:</p>
+			<p class="western" style="margin-bottom: 0in; border: none; padding: 0in">
+			x = 1:3:19</p>
+			<p class="western" style="margin-bottom: 0in; border: none; padding: 0in">
+			Reshape a matrix into a column vector:</p>
+			<p class="western" style="margin-bottom: 0in; border: none; padding: 0in">
+			A(:)</p>
+			<p class="western" style="margin-bottom: 0in; border: none; padding: 0in">
+			Assign new elements without changing the shape of an array:</p>
+			<p class="western" style="margin-bottom: 0in; border: none; padding: 0in">
+			A = rand(3,4);<br/>
+A(:) = 1:12;</p>
+			<p class="western" style="margin-bottom: 0in; border: none; padding: 0in">
+			Index a range of elements in a particular dimension:</p>
+			<p class="western" style="margin-bottom: 0in; border: none; padding: 0in">
+			A(2:5,3)</p>
+			<p class="western" style="margin-bottom: 0in; border: none; padding: 0in">
+			Index all elements in a particular dimension:</p>
+			<p class="western" style="margin-bottom: 0in; border: none; padding: 0in">
+			A(:,3)</p>
+			<p class="western" style="margin-bottom: 0in; border: none; padding: 0in">
+			for loop bounds:</p>
+			<p class="western" style="border-top: none; border-bottom: none; border-left: none; border-right: 1px solid #000000; padding: 0in">
+			x = 1;<br/>
+for k = 1:25<br/>
+    x = x + x^2;<br/>
+end</p>
+		</td>
+	</tr>
+	<tr valign="top">
+		<td width="29" bgcolor="#ffffff" style="background: #ffffff" style="border-top: 1px solid #cccccc; border-bottom: none; border-left: 1px solid #000000; border-right: 1px solid #cccccc; padding-top: 0.03in; padding-bottom: 0in; padding-left: 0.06in; padding-right: 0.06in">
+			<p class="western" style="border: none; padding: 0in">;</p>
+		</td>
+		<td width="55" bgcolor="#ffffff" style="background: #ffffff" style="border-top: 1px solid #cccccc; border-bottom: none; border-left: 1px solid #cccccc; border-right: 1px solid #cccccc; padding-top: 0.03in; padding-bottom: 0in; padding-left: 0.06in; padding-right: 0.06in">
+			<p class="western" style="border: none; padding: 0in">Semicolon</p>
+		</td>
+		<td width="90" bgcolor="#ffffff" style="background: #ffffff" style="border-top: 1px solid #cccccc; border-bottom: none; border-left: 1px solid #cccccc; border-right: 1px solid #cccccc; padding-top: 0.03in; padding-bottom: 0in; padding-left: 0.06in; padding-right: 0.06in">
+			<ol>
+				<li/>
+<p class="western" style="margin-bottom: 0in; border: none; padding: 0in">
+				Signify end of row</p>
+				<li/>
+<p class="western" style="border: none; padding: 0in">Suppress
+				output of code line</p>
+			</ol>
+		</td>
+		<td width="200" bgcolor="#ffffff" style="background: #ffffff" style="border-top: 1px solid #cccccc; border-bottom: none; border-left: 1px solid #cccccc; border-right: 1px solid #cccccc; padding-top: 0.03in; padding-bottom: 0in; padding-left: 0.06in; padding-right: 0.06in">
+			<p class="western" style="margin-bottom: 0in; border: none; padding: 0in">
+			Use semicolons to separate rows in an array creation command, or
+			to suppress the output display of a line of code.</p>
+			<ol>
+				<li/>
+<p class="western" style="border: none; padding: 0in"><a href="https://es.mathworks.com/help/matlab/ref/vertcat.html"><font color="#1155cc"><u>vertcat</u></font></a></p>
+			</ol>
+		</td>
+		<td width="196" bgcolor="#ffffff" style="background: #ffffff" style="border-top: 1px solid #cccccc; border-bottom: none; border-left: 1px solid #cccccc; border-right: 1px solid #cccccc; padding-top: 0.03in; padding-bottom: 0in; padding-left: 0.06in; padding-right: 0.06in">
+			<p class="western" style="margin-bottom: 0in; border: none; padding: 0in">
+			Separate rows to create an array:</p>
+			<p class="western" style="margin-bottom: 0in; border: none; padding: 0in">
+			A = [12,13; 14,15]</p>
+			<p class="western" style="margin-bottom: 0in; border: none; padding: 0in">
+			Suppress code output:</p>
+			<p class="western" style="margin-bottom: 0in; border: none; padding: 0in">
+			Y = max(A);</p>
+			<p class="western" style="margin-bottom: 0in; border: none; padding: 0in">
+			Separate multiple commands on a single line (suppressing output):</p>
+			<p class="western" style="border-top: none; border-bottom: none; border-left: none; border-right: 1px solid #000000; padding: 0in">
+			A = 12.5;  B = 42.7,  C = 1.25;<br/>
+B =<br/>
+   42.7000<br/>
+<br/>
+
+			</p>
+		</td>
+	</tr>
+	<tr valign="top">
+		<td width="29" bgcolor="#ffffff" style="background: #ffffff" style="border-top: 1px solid #cccccc; border-bottom: none; border-left: 1px solid #000000; border-right: 1px solid #cccccc; padding-top: 0.03in; padding-bottom: 0in; padding-left: 0.06in; padding-right: 0.06in">
+			<p class="western" style="border: none; padding: 0in">( )</p>
+		</td>
+		<td width="55" bgcolor="#ffffff" style="background: #ffffff" style="border-top: 1px solid #cccccc; border-bottom: none; border-left: 1px solid #cccccc; border-right: 1px solid #cccccc; padding-top: 0.03in; padding-bottom: 0in; padding-left: 0.06in; padding-right: 0.06in">
+			<p class="western" style="border: none; padding: 0in">Parentheses</p>
+		</td>
+		<td width="90" bgcolor="#ffffff" style="background: #ffffff" style="border-top: 1px solid #cccccc; border-bottom: none; border-left: 1px solid #cccccc; border-right: 1px solid #cccccc; padding-top: 0.03in; padding-bottom: 0in; padding-left: 0.06in; padding-right: 0.06in">
+			<ol>
+				<li/>
+<p class="western" style="margin-bottom: 0in; border: none; padding: 0in">
+				Operator precedence</p>
+				<li/>
+<p class="western" style="margin-bottom: 0in; border: none; padding: 0in">
+				Function argument enclosure</p>
+				<li/>
+<p class="western" style="border: none; padding: 0in">Indexing</p>
+			</ol>
+		</td>
+		<td width="200" bgcolor="#ffffff" style="background: #ffffff" style="border-top: 1px solid #cccccc; border-bottom: none; border-left: 1px solid #cccccc; border-right: 1px solid #cccccc; padding-top: 0.03in; padding-bottom: 0in; padding-left: 0.06in; padding-right: 0.06in">
+			<p class="western" style="margin-bottom: 0in; border: none; padding: 0in">
+			Use parentheses to specify precedence of operations, enclose
+			function input arguments, and index into an array.</p>
+			<ol>
+				<li/>
+<p class="western" style="margin-bottom: 0in; border: none; padding: 0in">
+				<font color="#1155cc"><u><a href="https://es.mathworks.com/help/matlab/matlab_prog/operator-precedence.html">Operator</a><a href="https://es.mathworks.com/help/matlab/matlab_prog/operator-precedence.html">
+				</a><a href="https://es.mathworks.com/help/matlab/matlab_prog/operator-precedence.html">Precedence</a></u></font></p>
+				<li/>
+<p class="western" style="border: none; padding: 0in"><font color="#1155cc"><u><a href="https://es.mathworks.com/help/matlab/math/matrix-indexing.html">Matrix</a><a href="https://es.mathworks.com/help/matlab/math/matrix-indexing.html">
+				</a><a href="https://es.mathworks.com/help/matlab/math/matrix-indexing.html">Indexing</a></u></font></p>
+			</ol>
+		</td>
+		<td width="196" bgcolor="#ffffff" style="background: #ffffff" style="border-top: 1px solid #cccccc; border-bottom: none; border-left: 1px solid #cccccc; border-right: 1px solid #cccccc; padding-top: 0.03in; padding-bottom: 0in; padding-left: 0.06in; padding-right: 0.06in">
+			<p class="western" style="margin-bottom: 0in; border: none; padding: 0in">
+			Precedence of operations:</p>
+			<p class="western" style="margin-bottom: 0in; border: none; padding: 0in">
+			(A.*(B./C)) - D</p>
+			<p class="western" style="margin-bottom: 0in; border: none; padding: 0in">
+			Function argument enclosure:</p>
+			<p class="western" style="margin-bottom: 0in; border: none; padding: 0in">
+			plot(X,Y,'r*')<br/>
+C = union(A,B)</p>
+			<p class="western" style="margin-bottom: 0in; border: none; padding: 0in">
+			Indexing:</p>
+			<p class="western" style="border-top: none; border-bottom: none; border-left: none; border-right: 1px solid #000000; padding: 0in">
+			A(3,:)<br/>
+A(1,2)<br/>
+A(1:5,1)</p>
+		</td>
+	</tr>
+	<tr valign="top">
+		<td width="29" bgcolor="#ffffff" style="background: #ffffff" style="border-top: 1px solid #cccccc; border-bottom: none; border-left: 1px solid #000000; border-right: 1px solid #cccccc; padding-top: 0.03in; padding-bottom: 0in; padding-left: 0.06in; padding-right: 0.06in">
+			<p class="western" style="border: none; padding: 0in">[ ]</p>
+		</td>
+		<td width="55" bgcolor="#ffffff" style="background: #ffffff" style="border-top: 1px solid #cccccc; border-bottom: none; border-left: 1px solid #cccccc; border-right: 1px solid #cccccc; padding-top: 0.03in; padding-bottom: 0in; padding-left: 0.06in; padding-right: 0.06in">
+			<p class="western" style="border: none; padding: 0in">Square
+			brackets</p>
+		</td>
+		<td width="90" bgcolor="#ffffff" style="background: #ffffff" style="border-top: 1px solid #cccccc; border-bottom: none; border-left: 1px solid #cccccc; border-right: 1px solid #cccccc; padding-top: 0.03in; padding-bottom: 0in; padding-left: 0.06in; padding-right: 0.06in">
+			<ol>
+				<li/>
+<p class="western" style="margin-bottom: 0in; border: none; padding: 0in">
+				Array construction</p>
+				<li/>
+<p class="western" style="margin-bottom: 0in; border: none; padding: 0in">
+				Array concatenation</p>
+				<li/>
+<p class="western" style="margin-bottom: 0in; border: none; padding: 0in">
+				Empty matrix and array element deletion</p>
+				<li/>
+<p class="western" style="border: none; padding: 0in">Multiple
+				output argument assignment</p>
+			</ol>
+		</td>
+		<td width="200" bgcolor="#ffffff" style="background: #ffffff" style="border-top: 1px solid #cccccc; border-bottom: none; border-left: 1px solid #cccccc; border-right: 1px solid #cccccc; padding-top: 0.03in; padding-bottom: 0in; padding-left: 0.06in; padding-right: 0.06in">
+			<p class="western" style="margin-bottom: 0in; border: none; padding: 0in">
+			Square brackets enable array construction and concatenation,
+			creation of empty matrices, deletion of array elements, and
+			capturing values returned by a function.</p>
+			<ol>
+				<li/>
+<p class="western" style="margin-bottom: 0in; border: none; padding: 0in">
+				<font color="#1155cc"><u><a href="https://es.mathworks.com/help/matlab/math/creating-and-concatenating-matrices.html">Creating</a><a href="https://es.mathworks.com/help/matlab/math/creating-and-concatenating-matrices.html">
+				</a><a href="https://es.mathworks.com/help/matlab/math/creating-and-concatenating-matrices.html">and</a><a href="https://es.mathworks.com/help/matlab/math/creating-and-concatenating-matrices.html">
+				</a><a href="https://es.mathworks.com/help/matlab/math/creating-and-concatenating-matrices.html">Concatenating</a><a href="https://es.mathworks.com/help/matlab/math/creating-and-concatenating-matrices.html">
+				</a><a href="https://es.mathworks.com/help/matlab/math/creating-and-concatenating-matrices.html">Matrices</a></u></font></p>
+				<li/>
+<p class="western" style="margin-bottom: 0in; border: none; padding: 0in">
+				<a href="https://es.mathworks.com/help/matlab/ref/horzcat.html"><font color="#1155cc"><u>horzcat</u></font></a></p>
+				<li/>
+<p class="western" style="border: none; padding: 0in"><a href="https://es.mathworks.com/help/matlab/ref/vertcat.html"><font color="#1155cc"><u>vertcat</u></font></a></p>
+			</ol>
+		</td>
+		<td width="196" bgcolor="#ffffff" style="background: #ffffff" style="border-top: 1px solid #cccccc; border-bottom: none; border-left: 1px solid #cccccc; border-right: 1px solid #cccccc; padding-top: 0.03in; padding-bottom: 0in; padding-left: 0.06in; padding-right: 0.06in">
+			<p class="western" style="margin-bottom: 0in; border: none; padding: 0in">
+			Construct a three-element vector:</p>
+			<p class="western" style="margin-bottom: 0in; border: none; padding: 0in">
+			X = [10 12 -3]</p>
+			<p class="western" style="margin-bottom: 0in; border: none; padding: 0in">
+			Add a new bottom row to a matrix:</p>
+			<p class="western" style="margin-bottom: 0in; border: none; padding: 0in">
+			A = rand(3);<br/>
+A = [A; 10 20 30]</p>
+			<p class="western" style="margin-bottom: 0in; border: none; padding: 0in">
+			Create an empty matrix:</p>
+			<p class="western" style="margin-bottom: 0in; border: none; padding: 0in">
+			A = []</p>
+			<p class="western" style="margin-bottom: 0in; border: none; padding: 0in">
+			Delete a matrix column:</p>
+			<p class="western" style="margin-bottom: 0in; border: none; padding: 0in">
+			A(:,1) = []</p>
+			<p class="western" style="margin-bottom: 0in; border: none; padding: 0in">
+			Capture three output arguments from a function:</p>
+			<p class="western" style="border-top: none; border-bottom: none; border-left: none; border-right: 1px solid #000000; padding: 0in">
+			[C,iA,iB] = union(A,B)</p>
+		</td>
+	</tr>
+	<tr valign="top">
+		<td width="29" bgcolor="#ffffff" style="background: #ffffff" style="border-top: 1px solid #cccccc; border-bottom: none; border-left: 1px solid #000000; border-right: 1px solid #cccccc; padding-top: 0.03in; padding-bottom: 0in; padding-left: 0.06in; padding-right: 0.06in">
+			<p class="western" style="border: none; padding: 0in">{ }</p>
+		</td>
+		<td width="55" bgcolor="#ffffff" style="background: #ffffff" style="border-top: 1px solid #cccccc; border-bottom: none; border-left: 1px solid #cccccc; border-right: 1px solid #cccccc; padding-top: 0.03in; padding-bottom: 0in; padding-left: 0.06in; padding-right: 0.06in">
+			<p class="western" style="border: none; padding: 0in">Curly
+			brackets</p>
+		</td>
+		<td width="90" bgcolor="#ffffff" style="background: #ffffff" style="border-top: 1px solid #cccccc; border-bottom: none; border-left: 1px solid #cccccc; border-right: 1px solid #cccccc; padding-top: 0.03in; padding-bottom: 0in; padding-left: 0.06in; padding-right: 0.06in">
+			<p class="western" style="border: none; padding: 0in">Cell array
+			assignment and contents</p>
+		</td>
+		<td width="200" bgcolor="#ffffff" style="background: #ffffff" style="border-top: 1px solid #cccccc; border-bottom: none; border-left: 1px solid #cccccc; border-right: 1px solid #cccccc; padding-top: 0.03in; padding-bottom: 0in; padding-left: 0.06in; padding-right: 0.06in">
+			<p class="western" style="margin-bottom: 0in; border: none; padding: 0in">
+			Use curly braces to construct a cell array, or to access the
+			contents of a particular cell in a cell array.</p>
+			<ol>
+				<li/>
+<p class="western" style="border: none; padding: 0in"><font color="#1155cc"><u><a href="https://es.mathworks.com/help/matlab/cell-arrays.html">Cell</a><a href="https://es.mathworks.com/help/matlab/cell-arrays.html">
+				</a><a href="https://es.mathworks.com/help/matlab/cell-arrays.html">Arrays</a></u></font></p>
+			</ol>
+		</td>
+		<td width="196" bgcolor="#ffffff" style="background: #ffffff" style="border-top: 1px solid #cccccc; border-bottom: none; border-left: 1px solid #cccccc; border-right: 1px solid #cccccc; padding-top: 0.03in; padding-bottom: 0in; padding-left: 0.06in; padding-right: 0.06in">
+			<p class="western" style="margin-bottom: 0in; border: none; padding: 0in">
+			To construct a cell array, enclose all elements of the array in
+			curly braces:</p>
+			<p class="western" style="margin-bottom: 0in; border: none; padding: 0in">
+			C = {[2.6 4.7 3.9], rand(8)*6, 'C. Coolidge'}<br/>
+<br/>
+
+			</p>
+			<p class="western" style="margin-bottom: 0in; border: none; padding: 0in">
+			Index to a specific cell array element by enclosing all indices in
+			curly braces:</p>
+			<p class="western" style="border-top: none; border-bottom: none; border-left: none; border-right: 1px solid #000000; padding: 0in">
+			A = C{4,7,2}<br/>
+<br/>
+
+			</p>
+		</td>
+	</tr>
+	<tr valign="top">
+		<td width="29" bgcolor="#ffffff" style="background: #ffffff" style="border-top: 1px solid #cccccc; border-bottom: none; border-left: 1px solid #000000; border-right: 1px solid #cccccc; padding-top: 0.03in; padding-bottom: 0in; padding-left: 0.06in; padding-right: 0.06in">
+			<p class="western" style="border: none; padding: 0in">%</p>
+		</td>
+		<td width="55" bgcolor="#ffffff" style="background: #ffffff" style="border-top: 1px solid #cccccc; border-bottom: none; border-left: 1px solid #cccccc; border-right: 1px solid #cccccc; padding-top: 0.03in; padding-bottom: 0in; padding-left: 0.06in; padding-right: 0.06in">
+			<p class="western" style="border: none; padding: 0in">Percent</p>
+		</td>
+		<td width="90" bgcolor="#ffffff" style="background: #ffffff" style="border-top: 1px solid #cccccc; border-bottom: none; border-left: 1px solid #cccccc; border-right: 1px solid #cccccc; padding-top: 0.03in; padding-bottom: 0in; padding-left: 0.06in; padding-right: 0.06in">
+			<ol>
+				<li/>
+<p class="western" style="margin-bottom: 0in; border: none; padding: 0in">
+				Comment</p>
+				<li/>
+<p class="western" style="border: none; padding: 0in">Conversion
+				specifier</p>
+			</ol>
+		</td>
+		<td width="200" bgcolor="#ffffff" style="background: #ffffff" style="border-top: 1px solid #cccccc; border-bottom: none; border-left: 1px solid #cccccc; border-right: 1px solid #cccccc; padding-top: 0.03in; padding-bottom: 0in; padding-left: 0.06in; padding-right: 0.06in">
+			<p class="western" style="margin-bottom: 0in; border: none; padding: 0in">
+			The percent sign is most commonly used to indicate nonexecutable
+			text within the body of a program. This text is normally used to
+			include comments in your code.</p>
+			<p class="western" style="margin-bottom: 0in; border: none; padding: 0in">
+			Some functions also interpret the percent sign as a conversion
+			specifier.</p>
+			<p class="western" style="margin-bottom: 0in; border: none; padding: 0in">
+			Two percent signs, %%, serve as a cell delimiter as described in
+			<font color="#1155cc"><u><a href="https://es.mathworks.com/help/matlab/matlab_prog/run-sections-of-programs.html">Run</a><a href="https://es.mathworks.com/help/matlab/matlab_prog/run-sections-of-programs.html">
+			</a><a href="https://es.mathworks.com/help/matlab/matlab_prog/run-sections-of-programs.html">Code</a><a href="https://es.mathworks.com/help/matlab/matlab_prog/run-sections-of-programs.html">
+			</a><a href="https://es.mathworks.com/help/matlab/matlab_prog/run-sections-of-programs.html">Sections</a></u></font>.</p>
+			<ol>
+				<li/>
+<p class="western" style="border: none; padding: 0in"><font color="#1155cc"><u><a href="https://es.mathworks.com/help/matlab/matlab_prog/comments.html">Add</a><a href="https://es.mathworks.com/help/matlab/matlab_prog/comments.html">
+				</a><a href="https://es.mathworks.com/help/matlab/matlab_prog/comments.html">Comments</a><a href="https://es.mathworks.com/help/matlab/matlab_prog/comments.html">
+				</a><a href="https://es.mathworks.com/help/matlab/matlab_prog/comments.html">to</a><a href="https://es.mathworks.com/help/matlab/matlab_prog/comments.html">
+				</a><a href="https://es.mathworks.com/help/matlab/matlab_prog/comments.html">Programs</a></u></font></p>
+			</ol>
+		</td>
+		<td width="196" bgcolor="#ffffff" style="background: #ffffff" style="border-top: 1px solid #cccccc; border-bottom: none; border-left: 1px solid #cccccc; border-right: 1px solid #cccccc; padding-top: 0.03in; padding-bottom: 0in; padding-left: 0.06in; padding-right: 0.06in">
+			<p class="western" style="margin-bottom: 0in; border: none; padding: 0in">
+			Add a comment to a block of code:</p>
+			<p class="western" style="margin-bottom: 0in; border: none; padding: 0in">
+			% The purpose of this loop is to compute<br/>
+% the value of ...</p>
+			<p class="western" style="margin-bottom: 0in; border: none; padding: 0in">
+			Use conversion specifier with sprintf:</p>
+			<p class="western" style="border-top: none; border-bottom: none; border-left: none; border-right: 1px solid #000000; padding: 0in">
+			sprintf('%s = %d', name, value)</p>
+		</td>
+	</tr>
+	<tr valign="top">
+		<td width="29" bgcolor="#ffffff" style="background: #ffffff" style="border-top: 1px solid #cccccc; border-bottom: none; border-left: 1px solid #000000; border-right: 1px solid #cccccc; padding-top: 0.03in; padding-bottom: 0in; padding-left: 0.06in; padding-right: 0.06in">
+			<p class="western" style="border: none; padding: 0in">%{ %}</p>
+		</td>
+		<td width="55" bgcolor="#ffffff" style="background: #ffffff" style="border-top: 1px solid #cccccc; border-bottom: none; border-left: 1px solid #cccccc; border-right: 1px solid #cccccc; padding-top: 0.03in; padding-bottom: 0in; padding-left: 0.06in; padding-right: 0.06in">
+			<p class="western" style="border: none; padding: 0in">Percent
+			curly bracket</p>
+		</td>
+		<td width="90" bgcolor="#ffffff" style="background: #ffffff" style="border-top: 1px solid #cccccc; border-bottom: none; border-left: 1px solid #cccccc; border-right: 1px solid #cccccc; padding-top: 0.03in; padding-bottom: 0in; padding-left: 0.06in; padding-right: 0.06in">
+			<p class="western" style="border: none; padding: 0in">Block
+			comments</p>
+		</td>
+		<td width="200" bgcolor="#ffffff" style="background: #ffffff" style="border-top: 1px solid #cccccc; border-bottom: none; border-left: 1px solid #cccccc; border-right: 1px solid #cccccc; padding-top: 0.03in; padding-bottom: 0in; padding-left: 0.06in; padding-right: 0.06in">
+			<p class="western" style="margin-bottom: 0in; border: none; padding: 0in">
+			The %{ and %}symbols enclose a block of comments that extend
+			beyond one line.</p>
+			<p class="western" style="margin-bottom: 0in; border: none; padding: 0in">
+			Note</p>
+			<p class="western" style="margin-bottom: 0in; border: none; padding: 0in">
+			With the exception of whitespace characters, the %{ and
+			%}operators must appear alone on the lines that immediately
+			precede and follow the block of help text. Do not include any
+			other text on these lines.</p>
+			<ol>
+				<li/>
+<p class="western" style="border: none; padding: 0in"><font color="#1155cc"><u><a href="https://es.mathworks.com/help/matlab/matlab_prog/comments.html">Add</a><a href="https://es.mathworks.com/help/matlab/matlab_prog/comments.html">
+				</a><a href="https://es.mathworks.com/help/matlab/matlab_prog/comments.html">Comments</a><a href="https://es.mathworks.com/help/matlab/matlab_prog/comments.html">
+				</a><a href="https://es.mathworks.com/help/matlab/matlab_prog/comments.html">to</a><a href="https://es.mathworks.com/help/matlab/matlab_prog/comments.html">
+				</a><a href="https://es.mathworks.com/help/matlab/matlab_prog/comments.html">Programs</a></u></font></p>
+			</ol>
+		</td>
+		<td width="196" bgcolor="#ffffff" style="background: #ffffff" style="border-top: 1px solid #cccccc; border-bottom: none; border-left: 1px solid #cccccc; border-right: 1px solid #cccccc; padding-top: 0.03in; padding-bottom: 0in; padding-left: 0.06in; padding-right: 0.06in">
+			<p class="western" style="margin-bottom: 0in; border: none; padding: 0in">
+			Enclose any multiline comments with percent followed by an opening
+			or closing brace:</p>
+			<p class="western" style="border-top: none; border-bottom: none; border-left: none; border-right: 1px solid #000000; padding: 0in">
+			%{<br/>
+The purpose of this routine is to compute<br/>
+the value
+			of ... <br/>
+%}<br/>
+<br/>
+
+			</p>
+		</td>
+	</tr>
+	<tr valign="top">
+		<td width="29" bgcolor="#ffffff" style="background: #ffffff" style="border-top: 1px solid #cccccc; border-bottom: none; border-left: 1px solid #000000; border-right: 1px solid #cccccc; padding-top: 0.03in; padding-bottom: 0in; padding-left: 0.06in; padding-right: 0.06in">
+			<p class="western" style="border: none; padding: 0in">!</p>
+		</td>
+		<td width="55" bgcolor="#ffffff" style="background: #ffffff" style="border-top: 1px solid #cccccc; border-bottom: none; border-left: 1px solid #cccccc; border-right: 1px solid #cccccc; padding-top: 0.03in; padding-bottom: 0in; padding-left: 0.06in; padding-right: 0.06in">
+			<p class="western" style="border: none; padding: 0in">Exclamation
+			point</p>
+		</td>
+		<td width="90" bgcolor="#ffffff" style="background: #ffffff" style="border-top: 1px solid #cccccc; border-bottom: none; border-left: 1px solid #cccccc; border-right: 1px solid #cccccc; padding-top: 0.03in; padding-bottom: 0in; padding-left: 0.06in; padding-right: 0.06in">
+			<p class="western" style="border: none; padding: 0in">Operating
+			system command</p>
+		</td>
+		<td width="200" bgcolor="#ffffff" style="background: #ffffff" style="border-top: 1px solid #cccccc; border-bottom: none; border-left: 1px solid #cccccc; border-right: 1px solid #cccccc; padding-top: 0.03in; padding-bottom: 0in; padding-left: 0.06in; padding-right: 0.06in">
+			<p class="western" style="margin-bottom: 0in; border: none; padding: 0in">
+			The exclamation point precedes operating system commands that you
+			want to execute from within MATLAB.</p>
+			<ol>
+				<li/>
+<p class="western" style="border: none; padding: 0in"><font color="#1155cc"><u><a href="https://es.mathworks.com/help/matlab/matlab_external/shell-escape-functions.html">Shell</a><a href="https://es.mathworks.com/help/matlab/matlab_external/shell-escape-functions.html">
+				</a><a href="https://es.mathworks.com/help/matlab/matlab_external/shell-escape-functions.html">Escape</a><a href="https://es.mathworks.com/help/matlab/matlab_external/shell-escape-functions.html">
+				</a><a href="https://es.mathworks.com/help/matlab/matlab_external/shell-escape-functions.html">Functions</a></u></font></p>
+			</ol>
+		</td>
+		<td width="196" bgcolor="#ffffff" style="background: #ffffff" style="border-top: 1px solid #cccccc; border-bottom: none; border-left: 1px solid #cccccc; border-right: 1px solid #cccccc; padding-top: 0.03in; padding-bottom: 0in; padding-left: 0.06in; padding-right: 0.06in">
+			<p class="western" style="margin-bottom: 0in; border: none; padding: 0in">
+			The exclamation point initiates a shell escape function. Such a
+			function is to be performed directly by the operating system:</p>
+			<p class="western" style="border-top: none; border-bottom: none; border-left: none; border-right: 1px solid #000000; padding: 0in">
+			!rmdir oldtests<br/>
+<br/>
+
+			</p>
+		</td>
+	</tr>
+	<tr valign="top">
+		<td width="29" bgcolor="#ffffff" style="background: #ffffff" style="border-top: 1px solid #cccccc; border-bottom: none; border-left: 1px solid #000000; border-right: 1px solid #cccccc; padding-top: 0.03in; padding-bottom: 0in; padding-left: 0.06in; padding-right: 0.06in">
+			<p class="western" style="border: none; padding: 0in">?</p>
+		</td>
+		<td width="55" bgcolor="#ffffff" style="background: #ffffff" style="border-top: 1px solid #cccccc; border-bottom: none; border-left: 1px solid #cccccc; border-right: 1px solid #cccccc; padding-top: 0.03in; padding-bottom: 0in; padding-left: 0.06in; padding-right: 0.06in">
+			<p class="western" style="border: none; padding: 0in">Question
+			mark</p>
+		</td>
+		<td width="90" bgcolor="#ffffff" style="background: #ffffff" style="border-top: 1px solid #cccccc; border-bottom: none; border-left: 1px solid #cccccc; border-right: 1px solid #cccccc; padding-top: 0.03in; padding-bottom: 0in; padding-left: 0.06in; padding-right: 0.06in">
+			<p class="western" style="border: none; padding: 0in">Metaclass
+			for MATLAB class</p>
+		</td>
+		<td width="200" bgcolor="#ffffff" style="background: #ffffff" style="border-top: 1px solid #cccccc; border-bottom: none; border-left: 1px solid #cccccc; border-right: 1px solid #cccccc; padding-top: 0.03in; padding-bottom: 0in; padding-left: 0.06in; padding-right: 0.06in">
+			<p class="western" style="margin-bottom: 0in; border: none; padding: 0in">
+			The question mark retrieves the meta.class object for a particular
+			class name. The ?operator works only with a class name, not an
+			object.</p>
+			<ol>
+				<li/>
+<p class="western" style="border: none; padding: 0in"><a href="https://es.mathworks.com/help/matlab/ref/metaclass.html"><font color="#1155cc"><u>metaclass</u></font></a></p>
+			</ol>
+		</td>
+		<td width="196" bgcolor="#ffffff" style="background: #ffffff" style="border-top: 1px solid #cccccc; border-bottom: none; border-left: 1px solid #cccccc; border-right: 1px solid #cccccc; padding-top: 0.03in; padding-bottom: 0in; padding-left: 0.06in; padding-right: 0.06in">
+			<p class="western" style="margin-bottom: 0in; border: none; padding: 0in">
+			Retrieve the meta.class object for class inputParser:</p>
+			<p class="western" style="border-top: none; border-bottom: none; border-left: none; border-right: 1px solid #000000; padding: 0in">
+			?inputParser</p>
+		</td>
+	</tr>
+	<tr valign="top">
+		<td width="29" bgcolor="#ffffff" style="background: #ffffff" style="border-top: 1px solid #cccccc; border-bottom: none; border-left: 1px solid #000000; border-right: 1px solid #cccccc; padding-top: 0.03in; padding-bottom: 0in; padding-left: 0.06in; padding-right: 0.06in">
+			<p class="western" style="border: none; padding: 0in">''</p>
+		</td>
+		<td width="55" bgcolor="#ffffff" style="background: #ffffff" style="border-top: 1px solid #cccccc; border-bottom: none; border-left: 1px solid #cccccc; border-right: 1px solid #cccccc; padding-top: 0.03in; padding-bottom: 0in; padding-left: 0.06in; padding-right: 0.06in">
+			<p class="western" style="border: none; padding: 0in">Single
+			quotes</p>
+		</td>
+		<td width="90" bgcolor="#ffffff" style="background: #ffffff" style="border-top: 1px solid #cccccc; border-bottom: none; border-left: 1px solid #cccccc; border-right: 1px solid #cccccc; padding-top: 0.03in; padding-bottom: 0in; padding-left: 0.06in; padding-right: 0.06in">
+			<p class="western" style="border: none; padding: 0in">Character
+			array constructor</p>
+		</td>
+		<td width="200" bgcolor="#ffffff" style="background: #ffffff" style="border-top: 1px solid #cccccc; border-bottom: none; border-left: 1px solid #cccccc; border-right: 1px solid #cccccc; padding-top: 0.03in; padding-bottom: 0in; padding-left: 0.06in; padding-right: 0.06in">
+			<p class="western" style="margin-bottom: 0in; border: none; padding: 0in">
+			Use single quotes to create character vectors that have class
+			char.</p>
+			<ol>
+				<li/>
+<p class="western" style="border: none; padding: 0in"><font color="#1155cc"><u><a href="https://es.mathworks.com/help/matlab/matlab_prog/represent-text-with-character-and-string-arrays.html">Represent</a><a href="https://es.mathworks.com/help/matlab/matlab_prog/represent-text-with-character-and-string-arrays.html">
+				</a><a href="https://es.mathworks.com/help/matlab/matlab_prog/represent-text-with-character-and-string-arrays.html">Text</a><a href="https://es.mathworks.com/help/matlab/matlab_prog/represent-text-with-character-and-string-arrays.html">
+				</a><a href="https://es.mathworks.com/help/matlab/matlab_prog/represent-text-with-character-and-string-arrays.html">with</a><a href="https://es.mathworks.com/help/matlab/matlab_prog/represent-text-with-character-and-string-arrays.html">
+				</a><a href="https://es.mathworks.com/help/matlab/matlab_prog/represent-text-with-character-and-string-arrays.html">Character</a><a href="https://es.mathworks.com/help/matlab/matlab_prog/represent-text-with-character-and-string-arrays.html">
+				</a><a href="https://es.mathworks.com/help/matlab/matlab_prog/represent-text-with-character-and-string-arrays.html">and</a><a href="https://es.mathworks.com/help/matlab/matlab_prog/represent-text-with-character-and-string-arrays.html">
+				</a><a href="https://es.mathworks.com/help/matlab/matlab_prog/represent-text-with-character-and-string-arrays.html">String</a><a href="https://es.mathworks.com/help/matlab/matlab_prog/represent-text-with-character-and-string-arrays.html">
+				</a><a href="https://es.mathworks.com/help/matlab/matlab_prog/represent-text-with-character-and-string-arrays.html">Arrays</a></u></font></p>
+			</ol>
+		</td>
+		<td width="196" bgcolor="#ffffff" style="background: #ffffff" style="border-top: 1px solid #cccccc; border-bottom: none; border-left: 1px solid #cccccc; border-right: 1px solid #cccccc; padding-top: 0.03in; padding-bottom: 0in; padding-left: 0.06in; padding-right: 0.06in">
+			<p class="western" style="margin-bottom: 0in; border: none; padding: 0in">
+			Create a character vector:</p>
+			<p class="western" style="border-top: none; border-bottom: none; border-left: none; border-right: 1px solid #000000; padding: 0in">
+			chr = 'Hello, world'</p>
+		</td>
+	</tr>
+	<tr valign="top">
+		<td width="29" bgcolor="#ffffff" style="background: #ffffff" style="border-top: 1px solid #cccccc; border-bottom: none; border-left: 1px solid #000000; border-right: 1px solid #cccccc; padding-top: 0.03in; padding-bottom: 0in; padding-left: 0.06in; padding-right: 0.06in">
+			<p class="western" style="border: none; padding: 0in">&quot;&quot;</p>
+		</td>
+		<td width="55" bgcolor="#ffffff" style="background: #ffffff" style="border-top: 1px solid #cccccc; border-bottom: none; border-left: 1px solid #cccccc; border-right: 1px solid #cccccc; padding-top: 0.03in; padding-bottom: 0in; padding-left: 0.06in; padding-right: 0.06in">
+			<p class="western" style="border: none; padding: 0in">Double
+			quotes</p>
+		</td>
+		<td width="90" bgcolor="#ffffff" style="background: #ffffff" style="border-top: 1px solid #cccccc; border-bottom: none; border-left: 1px solid #cccccc; border-right: 1px solid #cccccc; padding-top: 0.03in; padding-bottom: 0in; padding-left: 0.06in; padding-right: 0.06in">
+			<p class="western" style="border: none; padding: 0in">String
+			constructor</p>
+		</td>
+		<td width="200" bgcolor="#ffffff" style="background: #ffffff" style="border-top: 1px solid #cccccc; border-bottom: none; border-left: 1px solid #cccccc; border-right: 1px solid #cccccc; padding-top: 0.03in; padding-bottom: 0in; padding-left: 0.06in; padding-right: 0.06in">
+			<p class="western" style="margin-bottom: 0in; border: none; padding: 0in">
+			Use double quotes to create string scalars that have classstring.</p>
+			<ol>
+				<li/>
+<p class="western" style="border: none; padding: 0in"><font color="#1155cc"><u><a href="https://es.mathworks.com/help/matlab/matlab_prog/represent-text-with-character-and-string-arrays.html">Represent</a><a href="https://es.mathworks.com/help/matlab/matlab_prog/represent-text-with-character-and-string-arrays.html">
+				</a><a href="https://es.mathworks.com/help/matlab/matlab_prog/represent-text-with-character-and-string-arrays.html">Text</a><a href="https://es.mathworks.com/help/matlab/matlab_prog/represent-text-with-character-and-string-arrays.html">
+				</a><a href="https://es.mathworks.com/help/matlab/matlab_prog/represent-text-with-character-and-string-arrays.html">with</a><a href="https://es.mathworks.com/help/matlab/matlab_prog/represent-text-with-character-and-string-arrays.html">
+				</a><a href="https://es.mathworks.com/help/matlab/matlab_prog/represent-text-with-character-and-string-arrays.html">Character</a><a href="https://es.mathworks.com/help/matlab/matlab_prog/represent-text-with-character-and-string-arrays.html">
+				</a><a href="https://es.mathworks.com/help/matlab/matlab_prog/represent-text-with-character-and-string-arrays.html">and</a><a href="https://es.mathworks.com/help/matlab/matlab_prog/represent-text-with-character-and-string-arrays.html">
+				</a><a href="https://es.mathworks.com/help/matlab/matlab_prog/represent-text-with-character-and-string-arrays.html">String</a><a href="https://es.mathworks.com/help/matlab/matlab_prog/represent-text-with-character-and-string-arrays.html">
+				</a><a href="https://es.mathworks.com/help/matlab/matlab_prog/represent-text-with-character-and-string-arrays.html">Arrays</a></u></font></p>
+			</ol>
+		</td>
+		<td width="196" bgcolor="#ffffff" style="background: #ffffff" style="border-top: 1px solid #cccccc; border-bottom: none; border-left: 1px solid #cccccc; border-right: 1px solid #cccccc; padding-top: 0.03in; padding-bottom: 0in; padding-left: 0.06in; padding-right: 0.06in">
+			<p class="western" style="margin-bottom: 0in; border: none; padding: 0in">
+			Create a string scalar:</p>
+			<p class="western" style="border-top: none; border-bottom: none; border-left: none; border-right: 1px solid #000000; padding: 0in">
+			S = &quot;Hello, world&quot;</p>
+		</td>
+	</tr>
+	<tr valign="top">
+		<td width="29" bgcolor="#ffffff" style="background: #ffffff" style="border-top: 1px solid #cccccc; border-bottom: none; border-left: 1px solid #000000; border-right: 1px solid #cccccc; padding-top: 0.03in; padding-bottom: 0in; padding-left: 0.06in; padding-right: 0.06in">
+			<p class="western" style="border: none; padding: 0in">N/A</p>
+		</td>
+		<td width="55" bgcolor="#ffffff" style="background: #ffffff" style="border-top: 1px solid #cccccc; border-bottom: none; border-left: 1px solid #cccccc; border-right: 1px solid #cccccc; padding-top: 0.03in; padding-bottom: 0in; padding-left: 0.06in; padding-right: 0.06in">
+			<p class="western" style="border: none; padding: 0in">Space
+			character</p>
+		</td>
+		<td width="90" bgcolor="#ffffff" style="background: #ffffff" style="border-top: 1px solid #cccccc; border-bottom: none; border-left: 1px solid #cccccc; border-right: 1px solid #cccccc; padding-top: 0.03in; padding-bottom: 0in; padding-left: 0.06in; padding-right: 0.06in">
+			<p class="western" style="border: none; padding: 0in">Separator</p>
+		</td>
+		<td width="200" bgcolor="#ffffff" style="background: #ffffff" style="border-top: 1px solid #cccccc; border-bottom: none; border-left: 1px solid #cccccc; border-right: 1px solid #cccccc; padding-top: 0.03in; padding-bottom: 0in; padding-left: 0.06in; padding-right: 0.06in">
+			<p class="western" style="border: none; padding: 0in">Use the
+			space character to separate row elements in an array constructor,
+			or the values returned by a function. In these contexts, the space
+			character and comma are equivalent.</p>
+		</td>
+		<td width="196" bgcolor="#ffffff" style="background: #ffffff" style="border-top: 1px solid #cccccc; border-bottom: none; border-left: 1px solid #cccccc; border-right: 1px solid #cccccc; padding-top: 0.03in; padding-bottom: 0in; padding-left: 0.06in; padding-right: 0.06in">
+			<p class="western" style="margin-bottom: 0in; border: none; padding: 0in">
+			Separate row elements to create an array:</p>
+			<p class="western" style="margin-bottom: 0in; border: none; padding: 0in">
+			% These statements are equivalent<br/>
+A = [12 13; 14 15]<br/>
+A =
+			[12,13; 14,15]</p>
+			<p class="western" style="margin-bottom: 0in; border: none; padding: 0in">
+			Separate output arguments in function calls:</p>
+			<p class="western" style="border-top: none; border-bottom: none; border-left: none; border-right: 1px solid #000000; padding: 0in">
+			% These statements are equivalent<br/>
+[Y I] = max(A)<br/>
+[Y,I] =
+			max(A)</p>
+		</td>
+	</tr>
+	<tr valign="top">
+		<td width="29" bgcolor="#ffffff" style="background: #ffffff" style="border-top: 1px solid #cccccc; border-bottom: none; border-left: 1px solid #000000; border-right: 1px solid #cccccc; padding-top: 0.03in; padding-bottom: 0in; padding-left: 0.06in; padding-right: 0.06in">
+			<p class="western" style="border: none; padding: 0in">~</p>
+		</td>
+		<td width="55" bgcolor="#ffffff" style="background: #ffffff" style="border-top: 1px solid #cccccc; border-bottom: none; border-left: 1px solid #cccccc; border-right: 1px solid #cccccc; padding-top: 0.03in; padding-bottom: 0in; padding-left: 0.06in; padding-right: 0.06in">
+			<p class="western" style="border: none; padding: 0in">Tilde</p>
+		</td>
+		<td width="90" bgcolor="#ffffff" style="background: #ffffff" style="border-top: 1px solid #cccccc; border-bottom: none; border-left: 1px solid #cccccc; border-right: 1px solid #cccccc; padding-top: 0.03in; padding-bottom: 0in; padding-left: 0.06in; padding-right: 0.06in">
+			<ol>
+				<li/>
+<p class="western" style="margin-bottom: 0in; border: none; padding: 0in">
+				Logical NOT</p>
+				<li/>
+<p class="western" style="border: none; padding: 0in">Argument
+				placeholder</p>
+			</ol>
+		</td>
+		<td width="200" bgcolor="#ffffff" style="background: #ffffff" style="border-top: 1px solid #cccccc; border-bottom: none; border-left: 1px solid #cccccc; border-right: 1px solid #cccccc; padding-top: 0.03in; padding-bottom: 0in; padding-left: 0.06in; padding-right: 0.06in">
+			<p class="western" style="margin-bottom: 0in; border: none; padding: 0in">
+			Use the tilde symbol to represent logical NOT or to suppress
+			specific input or output arguments.</p>
+			<ol>
+				<li/>
+<p class="western" style="margin-bottom: 0in; border: none; padding: 0in">
+				<a href="https://es.mathworks.com/help/matlab/ref/not.html"><font color="#1155cc"><u>not</u></font></a></p>
+				<li/>
+<p class="western" style="margin-bottom: 0in; border: none; padding: 0in">
+				<font color="#1155cc"><u><a href="https://es.mathworks.com/help/matlab/matlab_prog/ignore-function-inputs.html">Ignore</a><a href="https://es.mathworks.com/help/matlab/matlab_prog/ignore-function-inputs.html">
+				</a><a href="https://es.mathworks.com/help/matlab/matlab_prog/ignore-function-inputs.html">Function</a><a href="https://es.mathworks.com/help/matlab/matlab_prog/ignore-function-inputs.html">
+				</a><a href="https://es.mathworks.com/help/matlab/matlab_prog/ignore-function-inputs.html">Inputs</a></u></font></p>
+				<li/>
+<p class="western" style="border: none; padding: 0in"><font color="#1155cc"><u><a href="https://es.mathworks.com/help/matlab/matlab_prog/ignore-function-outputs.html">Ignore</a><a href="https://es.mathworks.com/help/matlab/matlab_prog/ignore-function-outputs.html">
+				</a><a href="https://es.mathworks.com/help/matlab/matlab_prog/ignore-function-outputs.html">Function</a><a href="https://es.mathworks.com/help/matlab/matlab_prog/ignore-function-outputs.html">
+				</a><a href="https://es.mathworks.com/help/matlab/matlab_prog/ignore-function-outputs.html">Outputs</a></u></font></p>
+			</ol>
+		</td>
+		<td width="196" bgcolor="#ffffff" style="background: #ffffff" style="border-top: 1px solid #cccccc; border-bottom: none; border-left: 1px solid #cccccc; border-right: 1px solid #cccccc; padding-top: 0.03in; padding-bottom: 0in; padding-left: 0.06in; padding-right: 0.06in">
+			<p class="western" style="margin-bottom: 0in; border: none; padding: 0in">
+			Calculate the logical NOT of a matrix:</p>
+			<p class="western" style="margin-bottom: 0in; border: none; padding: 0in">
+			A = eye(3);<br/>
+~A</p>
+			<p class="western" style="margin-bottom: 0in; border: none; padding: 0in">
+			Determine where the elements of A are not equal to those of B:</p>
+			<p class="western" style="margin-bottom: 0in; border: none; padding: 0in">
+			A = [1 -1; 0 1]<br/>
+B = [1 -2; 3 2]<br/>
+A~=B</p>
+			<p class="western" style="margin-bottom: 0in; border: none; padding: 0in">
+			Return only the third output value of union:</p>
+			<p class="western" style="border-top: none; border-bottom: none; border-left: none; border-right: 1px solid #000000; padding: 0in">
+			[~,~,iB] = union(A,B)</p>
+		</td>
+	</tr>
+	<tr valign="top">
+		<td width="29" bgcolor="#ffffff" style="background: #ffffff" style="border-top: 1px solid #cccccc; border-bottom: none; border-left: 1px solid #000000; border-right: 1px solid #cccccc; padding-top: 0.03in; padding-bottom: 0in; padding-left: 0.06in; padding-right: 0.06in">
+			<p class="western" style="border: none; padding: 0in">=</p>
+		</td>
+		<td width="55" bgcolor="#ffffff" style="background: #ffffff" style="border-top: 1px solid #cccccc; border-bottom: none; border-left: 1px solid #cccccc; border-right: 1px solid #cccccc; padding-top: 0.03in; padding-bottom: 0in; padding-left: 0.06in; padding-right: 0.06in">
+			<p class="western" style="border: none; padding: 0in">Equal sign</p>
+		</td>
+		<td width="90" bgcolor="#ffffff" style="background: #ffffff" style="border-top: 1px solid #cccccc; border-bottom: none; border-left: 1px solid #cccccc; border-right: 1px solid #cccccc; padding-top: 0.03in; padding-bottom: 0in; padding-left: 0.06in; padding-right: 0.06in">
+			<p class="western" style="border: none; padding: 0in">Assignment</p>
+		</td>
+		<td width="200" bgcolor="#ffffff" style="background: #ffffff" style="border-top: 1px solid #cccccc; border-bottom: none; border-left: 1px solid #cccccc; border-right: 1px solid #cccccc; padding-top: 0.03in; padding-bottom: 0in; padding-left: 0.06in; padding-right: 0.06in">
+			<p class="western" style="margin-bottom: 0in; border: none; padding: 0in">
+			Use the equal sign to assign values to a variable. The syntaxB = A
+			stores the elements of A in variable B.</p>
+			<p class="western" style="margin-bottom: 0in; border: none; padding: 0in">
+			Note</p>
+			<p class="western" style="border: none; padding: 0in">The
+			=character is for assignment, whereas the ==character is for
+			comparing the elements in two arrays. See <a href="https://es.mathworks.com/help/matlab/ref/eq.html"><font color="#1155cc"><u>eq</u></font></a>
+			for more information.</p>
+		</td>
+		<td width="196" bgcolor="#ffffff" style="background: #ffffff" style="border-top: 1px solid #cccccc; border-bottom: none; border-left: 1px solid #cccccc; border-right: 1px solid #cccccc; padding-top: 0.03in; padding-bottom: 0in; padding-left: 0.06in; padding-right: 0.06in">
+			<p class="western" style="margin-bottom: 0in; border: none; padding: 0in">
+			Create a matrix A. Assign the values in A to a new variable, B.
+			Lastly, assign a new value to the first element in B.</p>
+			<p class="western" style="border-top: none; border-bottom: none; border-left: none; border-right: 1px solid #000000; padding: 0in">
+			A = [1 0; -1 0];<br/>
+B = A;<br/>
+B(1) = 200;</p>
+		</td>
+	</tr>
+</table>
+
