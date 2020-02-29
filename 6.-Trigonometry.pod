@@ -1,0 +1,494 @@
+<h1 class="western" style="border: none; padding: 0in; line-height: 115%"><a name="h.honceoxoex29"></a>
+<font color="#0b5394"><span style="text-decoration: none"><font face="Ubuntu Mono, serif"><font size="6" style="font-size: 26pt"><span style="font-style: normal"><b>Trigonometry</b></span></font></font></span></font></h1>
+<p class="western" style="margin-bottom: 0in; border: none; padding: 0in; line-height: 115%">
+<font color="#000000"><span style="text-decoration: none"><font face="Roboto Mono, serif"><font size="3" style="font-size: 12pt"><span style="font-style: normal"><span style="font-weight: normal">Sine,
+cosine, and related functions, with results in radians or degrees</span></span></font></font></span></font></p>
+<h2 class="western" style="border: none; padding: 0in; line-height: 115%"><a name="h.dv5b9x42uco"></a>
+<font color="#3d85c6"><span style="text-decoration: none"><font face="Ubuntu Condensed, serif"><font size="6" style="font-size: 24pt"><span style="font-style: normal"><b>Functions</b></span></font></font></span></font></h2>
+<table width="570" cellpadding="7" cellspacing="0">
+	<col width="59">
+	<col width="481">
+	<tr valign="top">
+		<td width="59" style="border-top: 1px solid #808080; border-bottom: none; border-left: 1px solid #808080; border-right: 1px solid #808080; padding-top: 0.07in; padding-bottom: 0in; padding-left: 0.07in; padding-right: 0.07in">
+			<p class="western" style="border: none; padding: 0in"><a href="https://es.mathworks.com/help/matlab/ref/sin.html"><font color="#1155cc"><u>sin</u></font></a></p>
+		</td>
+		<td width="481" style="border-top: 1px solid #808080; border-bottom: none; border-left: 1px solid #808080; border-right: 1px solid #808080; padding-top: 0.07in; padding-bottom: 0in; padding-left: 0.07in; padding-right: 0.07in">
+			<p class="western" align="left" style="border-top: none; border-bottom: none; border-left: none; border-right: 1px solid #000000; padding: 0in; orphans: 0; widows: 0">
+			Sine of argument in radians</p>
+		</td>
+	</tr>
+	<tr valign="top">
+		<td width="59" style="border-top: 1px solid #808080; border-bottom: none; border-left: 1px solid #808080; border-right: 1px solid #808080; padding-top: 0.07in; padding-bottom: 0in; padding-left: 0.07in; padding-right: 0.07in">
+			<p class="western" align="left" style="border: none; padding: 0in; orphans: 0; widows: 0">
+			<a href="https://es.mathworks.com/help/matlab/ref/sind.html"><font color="#1155cc"><u>sind</u></font></a></p>
+		</td>
+		<td width="481" style="border-top: 1px solid #808080; border-bottom: none; border-left: 1px solid #808080; border-right: 1px solid #808080; padding-top: 0.07in; padding-bottom: 0in; padding-left: 0.07in; padding-right: 0.07in">
+			<p class="western" align="left" style="border-top: none; border-bottom: none; border-left: none; border-right: 1px solid #000000; padding: 0in; orphans: 0; widows: 0">
+			Sine of argument in degrees</p>
+		</td>
+	</tr>
+	<tr valign="top">
+		<td width="59" style="border-top: 1px solid #808080; border-bottom: none; border-left: 1px solid #808080; border-right: 1px solid #808080; padding-top: 0.07in; padding-bottom: 0in; padding-left: 0.07in; padding-right: 0.07in">
+			<p class="western" align="left" style="border: none; padding: 0in; orphans: 0; widows: 0">
+			<a href="https://es.mathworks.com/help/matlab/ref/asin.html"><font color="#1155cc"><u>asin</u></font></a></p>
+		</td>
+		<td width="481" style="border-top: 1px solid #808080; border-bottom: none; border-left: 1px solid #808080; border-right: 1px solid #808080; padding-top: 0.07in; padding-bottom: 0in; padding-left: 0.07in; padding-right: 0.07in">
+			<p class="western" align="left" style="border-top: none; border-bottom: none; border-left: none; border-right: 1px solid #000000; padding: 0in; orphans: 0; widows: 0">
+			Inverse sine in radians</p>
+		</td>
+	</tr>
+	<tr valign="top">
+		<td width="59" style="border-top: 1px solid #808080; border-bottom: none; border-left: 1px solid #808080; border-right: 1px solid #808080; padding-top: 0.07in; padding-bottom: 0in; padding-left: 0.07in; padding-right: 0.07in">
+			<p class="western" align="left" style="border: none; padding: 0in; orphans: 0; widows: 0">
+			<a href="https://es.mathworks.com/help/matlab/ref/asind.html"><font color="#1155cc"><u>asind</u></font></a></p>
+		</td>
+		<td width="481" style="border-top: 1px solid #808080; border-bottom: none; border-left: 1px solid #808080; border-right: 1px solid #808080; padding-top: 0.07in; padding-bottom: 0in; padding-left: 0.07in; padding-right: 0.07in">
+			<p class="western" align="left" style="border-top: none; border-bottom: none; border-left: none; border-right: 1px solid #000000; padding: 0in; orphans: 0; widows: 0">
+			Inverse sine in degrees</p>
+		</td>
+	</tr>
+	<tr valign="top">
+		<td width="59" style="border-top: 1px solid #808080; border-bottom: none; border-left: 1px solid #808080; border-right: 1px solid #808080; padding-top: 0.07in; padding-bottom: 0in; padding-left: 0.07in; padding-right: 0.07in">
+			<p class="western" align="left" style="border: none; padding: 0in; orphans: 0; widows: 0">
+			<a href="https://es.mathworks.com/help/matlab/ref/sinh.html"><font color="#1155cc"><u>sinh</u></font></a></p>
+		</td>
+		<td width="481" style="border-top: 1px solid #808080; border-bottom: none; border-left: 1px solid #808080; border-right: 1px solid #808080; padding-top: 0.07in; padding-bottom: 0in; padding-left: 0.07in; padding-right: 0.07in">
+			<p class="western" align="left" style="border-top: none; border-bottom: none; border-left: none; border-right: 1px solid #000000; padding: 0in; orphans: 0; widows: 0">
+			Hyperbolic sine of argument in radians</p>
+		</td>
+	</tr>
+	<tr valign="top">
+		<td width="59" style="border-top: 1px solid #808080; border-bottom: none; border-left: 1px solid #808080; border-right: 1px solid #808080; padding-top: 0.07in; padding-bottom: 0in; padding-left: 0.07in; padding-right: 0.07in">
+			<p class="western" align="left" style="border: none; padding: 0in; orphans: 0; widows: 0">
+			<a href="https://es.mathworks.com/help/matlab/ref/asinh.html"><font color="#1155cc"><u>asinh</u></font></a></p>
+		</td>
+		<td width="481" style="border-top: 1px solid #808080; border-bottom: none; border-left: 1px solid #808080; border-right: 1px solid #808080; padding-top: 0.07in; padding-bottom: 0in; padding-left: 0.07in; padding-right: 0.07in">
+			<p class="western" align="left" style="border-top: none; border-bottom: none; border-left: none; border-right: 1px solid #000000; padding: 0in; orphans: 0; widows: 0">
+			Inverse hyperbolic sine</p>
+		</td>
+	</tr>
+</table>
+<p class="western" style="margin-bottom: 0in; border: none; padding: 0in; font-style: normal; font-weight: normal; line-height: 115%; text-decoration: none">
+<br/>
+
+</p>
+<table width="518" cellpadding="7" cellspacing="0">
+	<col width="52">
+	<col width="436">
+	<tr valign="top">
+		<td width="52" style="border-top: 1px solid #808080; border-bottom: none; border-left: 1px solid #808080; border-right: 1px solid #808080; padding-top: 0.07in; padding-bottom: 0in; padding-left: 0.07in; padding-right: 0.07in">
+			<p class="western" align="left" style="border: none; padding: 0in; orphans: 0; widows: 0">
+			<a href="https://es.mathworks.com/help/matlab/ref/cos.html"><font color="#1155cc"><u>cos</u></font></a></p>
+		</td>
+		<td width="436" style="border-top: 1px solid #808080; border-bottom: none; border-left: 1px solid #808080; border-right: 1px solid #808080; padding-top: 0.07in; padding-bottom: 0in; padding-left: 0.07in; padding-right: 0.07in">
+			<p class="western" align="left" style="border-top: none; border-bottom: none; border-left: none; border-right: 1px solid #000000; padding: 0in; orphans: 0; widows: 0">
+			Cosine of argument in radians</p>
+		</td>
+	</tr>
+	<tr valign="top">
+		<td width="52" style="border-top: 1px solid #808080; border-bottom: none; border-left: 1px solid #808080; border-right: 1px solid #808080; padding-top: 0.07in; padding-bottom: 0in; padding-left: 0.07in; padding-right: 0.07in">
+			<p class="western" align="left" style="border: none; padding: 0in; orphans: 0; widows: 0">
+			<a href="https://es.mathworks.com/help/matlab/ref/cosd.html"><font color="#1155cc"><u>cosd</u></font></a></p>
+		</td>
+		<td width="436" style="border-top: 1px solid #808080; border-bottom: none; border-left: 1px solid #808080; border-right: 1px solid #808080; padding-top: 0.07in; padding-bottom: 0in; padding-left: 0.07in; padding-right: 0.07in">
+			<p class="western" align="left" style="border-top: none; border-bottom: none; border-left: none; border-right: 1px solid #000000; padding: 0in; orphans: 0; widows: 0">
+			Cosine of argument in degrees</p>
+		</td>
+	</tr>
+	<tr valign="top">
+		<td width="52" style="border-top: 1px solid #808080; border-bottom: none; border-left: 1px solid #808080; border-right: 1px solid #808080; padding-top: 0.07in; padding-bottom: 0in; padding-left: 0.07in; padding-right: 0.07in">
+			<p class="western" align="left" style="border: none; padding: 0in; orphans: 0; widows: 0">
+			<a href="https://es.mathworks.com/help/matlab/ref/acos.html"><font color="#1155cc"><u>acos</u></font></a></p>
+		</td>
+		<td width="436" style="border-top: 1px solid #808080; border-bottom: none; border-left: 1px solid #808080; border-right: 1px solid #808080; padding-top: 0.07in; padding-bottom: 0in; padding-left: 0.07in; padding-right: 0.07in">
+			<p class="western" align="left" style="border-top: none; border-bottom: none; border-left: none; border-right: 1px solid #000000; padding: 0in; orphans: 0; widows: 0">
+			Inverse cosine in radians</p>
+		</td>
+	</tr>
+	<tr valign="top">
+		<td width="52" style="border-top: 1px solid #808080; border-bottom: none; border-left: 1px solid #808080; border-right: 1px solid #808080; padding-top: 0.07in; padding-bottom: 0in; padding-left: 0.07in; padding-right: 0.07in">
+			<p class="western" align="left" style="border: none; padding: 0in; orphans: 0; widows: 0">
+			<a href="https://es.mathworks.com/help/matlab/ref/acosd.html"><font color="#1155cc"><u>acosd</u></font></a></p>
+		</td>
+		<td width="436" style="border-top: 1px solid #808080; border-bottom: none; border-left: 1px solid #808080; border-right: 1px solid #808080; padding-top: 0.07in; padding-bottom: 0in; padding-left: 0.07in; padding-right: 0.07in">
+			<p class="western" align="left" style="border-top: none; border-bottom: none; border-left: none; border-right: 1px solid #000000; padding: 0in; orphans: 0; widows: 0">
+			Inverse cosine in degrees</p>
+		</td>
+	</tr>
+	<tr valign="top">
+		<td width="52" style="border-top: 1px solid #808080; border-bottom: none; border-left: 1px solid #808080; border-right: 1px solid #808080; padding-top: 0.07in; padding-bottom: 0in; padding-left: 0.07in; padding-right: 0.07in">
+			<p class="western" align="left" style="border: none; padding: 0in; orphans: 0; widows: 0">
+			<a href="https://es.mathworks.com/help/matlab/ref/cosh.html"><font color="#1155cc"><u>cosh</u></font></a></p>
+		</td>
+		<td width="436" style="border-top: 1px solid #808080; border-bottom: none; border-left: 1px solid #808080; border-right: 1px solid #808080; padding-top: 0.07in; padding-bottom: 0in; padding-left: 0.07in; padding-right: 0.07in">
+			<p class="western" align="left" style="border-top: none; border-bottom: none; border-left: none; border-right: 1px solid #000000; padding: 0in; orphans: 0; widows: 0">
+			Hyperbolic cosine</p>
+		</td>
+	</tr>
+	<tr valign="top">
+		<td width="52" style="border-top: 1px solid #808080; border-bottom: none; border-left: 1px solid #808080; border-right: 1px solid #808080; padding-top: 0.07in; padding-bottom: 0in; padding-left: 0.07in; padding-right: 0.07in">
+			<p class="western" align="left" style="border: none; padding: 0in; orphans: 0; widows: 0">
+			<a href="https://es.mathworks.com/help/matlab/ref/acosh.html"><font color="#1155cc"><u>acosh</u></font></a></p>
+		</td>
+		<td width="436" style="border-top: 1px solid #808080; border-bottom: none; border-left: 1px solid #808080; border-right: 1px solid #808080; padding-top: 0.07in; padding-bottom: 0in; padding-left: 0.07in; padding-right: 0.07in">
+			<p class="western" align="left" style="border-top: none; border-bottom: none; border-left: none; border-right: 1px solid #000000; padding: 0in; orphans: 0; widows: 0">
+			Inverse hyperbolic cosine</p>
+		</td>
+	</tr>
+</table>
+<p class="western" style="margin-bottom: 0in; border: none; padding: 0in; font-style: normal; font-weight: normal; line-height: 115%; text-decoration: none">
+<br/>
+
+</p>
+<table width="480" cellpadding="7" cellspacing="0">
+	<col width="67">
+	<col width="383">
+	<tr valign="top">
+		<td width="67" style="border-top: 1px solid #808080; border-bottom: none; border-left: 1px solid #808080; border-right: 1px solid #808080; padding-top: 0.07in; padding-bottom: 0in; padding-left: 0.07in; padding-right: 0.07in">
+			<p class="western" align="left" style="border: none; padding: 0in; orphans: 0; widows: 0">
+			<a href="https://es.mathworks.com/help/matlab/ref/tan.html"><font color="#1155cc"><u>tan</u></font></a></p>
+		</td>
+		<td width="383" style="border-top: 1px solid #808080; border-bottom: none; border-left: 1px solid #808080; border-right: 1px solid #808080; padding-top: 0.07in; padding-bottom: 0in; padding-left: 0.07in; padding-right: 0.07in">
+			<p class="western" align="left" style="border-top: none; border-bottom: none; border-left: none; border-right: 1px solid #000000; padding: 0in; orphans: 0; widows: 0">
+			Tangent of argument in radians</p>
+		</td>
+	</tr>
+	<tr valign="top">
+		<td width="67" style="border-top: 1px solid #808080; border-bottom: none; border-left: 1px solid #808080; border-right: 1px solid #808080; padding-top: 0.07in; padding-bottom: 0in; padding-left: 0.07in; padding-right: 0.07in">
+			<p class="western" align="left" style="border: none; padding: 0in; orphans: 0; widows: 0">
+			<a href="https://es.mathworks.com/help/matlab/ref/tand.html"><font color="#1155cc"><u>tand</u></font></a></p>
+		</td>
+		<td width="383" style="border-top: 1px solid #808080; border-bottom: none; border-left: 1px solid #808080; border-right: 1px solid #808080; padding-top: 0.07in; padding-bottom: 0in; padding-left: 0.07in; padding-right: 0.07in">
+			<p class="western" align="left" style="border-top: none; border-bottom: none; border-left: none; border-right: 1px solid #000000; padding: 0in; orphans: 0; widows: 0">
+			Tangent of argument in degrees</p>
+		</td>
+	</tr>
+	<tr valign="top">
+		<td width="67" style="border-top: 1px solid #808080; border-bottom: none; border-left: 1px solid #808080; border-right: 1px solid #808080; padding-top: 0.07in; padding-bottom: 0in; padding-left: 0.07in; padding-right: 0.07in">
+			<p class="western" align="left" style="border: none; padding: 0in; orphans: 0; widows: 0">
+			<a href="https://es.mathworks.com/help/matlab/ref/atan.html"><font color="#1155cc"><u>atan</u></font></a></p>
+		</td>
+		<td width="383" style="border-top: 1px solid #808080; border-bottom: none; border-left: 1px solid #808080; border-right: 1px solid #808080; padding-top: 0.07in; padding-bottom: 0in; padding-left: 0.07in; padding-right: 0.07in">
+			<p class="western" align="left" style="border-top: none; border-bottom: none; border-left: none; border-right: 1px solid #000000; padding: 0in; orphans: 0; widows: 0">
+			Inverse tangent in radians</p>
+		</td>
+	</tr>
+	<tr valign="top">
+		<td width="67" style="border-top: 1px solid #808080; border-bottom: none; border-left: 1px solid #808080; border-right: 1px solid #808080; padding-top: 0.07in; padding-bottom: 0in; padding-left: 0.07in; padding-right: 0.07in">
+			<p class="western" align="left" style="border: none; padding: 0in; orphans: 0; widows: 0">
+			<a href="https://es.mathworks.com/help/matlab/ref/atand.html"><font color="#1155cc"><u>atand</u></font></a></p>
+		</td>
+		<td width="383" style="border-top: 1px solid #808080; border-bottom: none; border-left: 1px solid #808080; border-right: 1px solid #808080; padding-top: 0.07in; padding-bottom: 0in; padding-left: 0.07in; padding-right: 0.07in">
+			<p class="western" align="left" style="border-top: none; border-bottom: none; border-left: none; border-right: 1px solid #000000; padding: 0in; orphans: 0; widows: 0">
+			Inverse tangent in degrees</p>
+		</td>
+	</tr>
+	<tr valign="top">
+		<td width="67" style="border-top: 1px solid #808080; border-bottom: none; border-left: 1px solid #808080; border-right: 1px solid #808080; padding-top: 0.07in; padding-bottom: 0in; padding-left: 0.07in; padding-right: 0.07in">
+			<p class="western" align="left" style="border: none; padding: 0in; orphans: 0; widows: 0">
+			<font color="#1155cc"><u><a href="https://es.mathworks.com/help/matlab/ref/atan2.html">atan</a><a href="https://es.mathworks.com/help/matlab/ref/atan2.html">2</a></u></font></p>
+		</td>
+		<td width="383" style="border-top: 1px solid #808080; border-bottom: none; border-left: 1px solid #808080; border-right: 1px solid #808080; padding-top: 0.07in; padding-bottom: 0in; padding-left: 0.07in; padding-right: 0.07in">
+			<p class="western" align="left" style="border-top: none; border-bottom: none; border-left: none; border-right: 1px solid #000000; padding: 0in; orphans: 0; widows: 0">
+			Four-quadrant inverse tangent</p>
+		</td>
+	</tr>
+	<tr valign="top">
+		<td width="67" style="border-top: 1px solid #808080; border-bottom: none; border-left: 1px solid #808080; border-right: 1px solid #808080; padding-top: 0.07in; padding-bottom: 0in; padding-left: 0.07in; padding-right: 0.07in">
+			<p class="western" align="left" style="border: none; padding: 0in; orphans: 0; widows: 0">
+			<font color="#1155cc"><u><a href="https://es.mathworks.com/help/matlab/ref/atan2d.html">atan</a><a href="https://es.mathworks.com/help/matlab/ref/atan2d.html">2</a><a href="https://es.mathworks.com/help/matlab/ref/atan2d.html">d</a></u></font></p>
+		</td>
+		<td width="383" style="border-top: 1px solid #808080; border-bottom: none; border-left: 1px solid #808080; border-right: 1px solid #808080; padding-top: 0.07in; padding-bottom: 0in; padding-left: 0.07in; padding-right: 0.07in">
+			<p class="western" align="left" style="border-top: none; border-bottom: none; border-left: none; border-right: 1px solid #000000; padding: 0in; orphans: 0; widows: 0">
+			Four-quadrant inverse tangent in degrees</p>
+		</td>
+	</tr>
+	<tr valign="top">
+		<td width="67" style="border-top: 1px solid #808080; border-bottom: none; border-left: 1px solid #808080; border-right: 1px solid #808080; padding-top: 0.07in; padding-bottom: 0in; padding-left: 0.07in; padding-right: 0.07in">
+			<p class="western" align="left" style="border: none; padding: 0in; orphans: 0; widows: 0">
+			<a href="https://es.mathworks.com/help/matlab/ref/tanh.html"><font color="#1155cc"><u>tanh</u></font></a></p>
+		</td>
+		<td width="383" style="border-top: 1px solid #808080; border-bottom: none; border-left: 1px solid #808080; border-right: 1px solid #808080; padding-top: 0.07in; padding-bottom: 0in; padding-left: 0.07in; padding-right: 0.07in">
+			<p class="western" align="left" style="border-top: none; border-bottom: none; border-left: none; border-right: 1px solid #000000; padding: 0in; orphans: 0; widows: 0">
+			Hyperbolic tangent</p>
+		</td>
+	</tr>
+	<tr valign="top">
+		<td width="67" style="border-top: 1px solid #808080; border-bottom: none; border-left: 1px solid #808080; border-right: 1px solid #808080; padding-top: 0.07in; padding-bottom: 0in; padding-left: 0.07in; padding-right: 0.07in">
+			<p class="western" align="left" style="border: none; padding: 0in; orphans: 0; widows: 0">
+			<a href="https://es.mathworks.com/help/matlab/ref/atanh.html"><font color="#1155cc"><u>atanh</u></font></a></p>
+		</td>
+		<td width="383" style="border-top: 1px solid #808080; border-bottom: none; border-left: 1px solid #808080; border-right: 1px solid #808080; padding-top: 0.07in; padding-bottom: 0in; padding-left: 0.07in; padding-right: 0.07in">
+			<p class="western" align="left" style="border-top: none; border-bottom: none; border-left: none; border-right: 1px solid #000000; padding: 0in; orphans: 0; widows: 0">
+			Inverse hyperbolic tangent</p>
+		</td>
+	</tr>
+</table>
+<p class="western" style="margin-bottom: 0in; border: none; padding: 0in; font-style: normal; font-weight: normal; line-height: 115%; text-decoration: none">
+<br/>
+
+</p>
+<table width="463" cellpadding="7" cellspacing="0">
+	<col width="55">
+	<col width="378">
+	<tr valign="top">
+		<td width="55" style="border-top: 1px solid #808080; border-bottom: none; border-left: 1px solid #808080; border-right: 1px solid #808080; padding-top: 0.07in; padding-bottom: 0in; padding-left: 0.07in; padding-right: 0.07in">
+			<p class="western" align="left" style="border: none; padding: 0in; orphans: 0; widows: 0">
+			<a href="https://es.mathworks.com/help/matlab/ref/csc.html"><font color="#1155cc"><u>csc</u></font></a></p>
+		</td>
+		<td width="378" style="border-top: 1px solid #808080; border-bottom: none; border-left: 1px solid #808080; border-right: 1px solid #808080; padding-top: 0.07in; padding-bottom: 0in; padding-left: 0.07in; padding-right: 0.07in">
+			<p class="western" align="left" style="border-top: none; border-bottom: none; border-left: none; border-right: 1px solid #000000; padding: 0in; orphans: 0; widows: 0">
+			Cosecant of input angle in radians</p>
+		</td>
+	</tr>
+	<tr valign="top">
+		<td width="55" style="border-top: 1px solid #808080; border-bottom: none; border-left: 1px solid #808080; border-right: 1px solid #808080; padding-top: 0.07in; padding-bottom: 0in; padding-left: 0.07in; padding-right: 0.07in">
+			<p class="western" align="left" style="border: none; padding: 0in; orphans: 0; widows: 0">
+			<a href="https://es.mathworks.com/help/matlab/ref/cscd.html"><font color="#1155cc"><u>cscd</u></font></a></p>
+		</td>
+		<td width="378" style="border-top: 1px solid #808080; border-bottom: none; border-left: 1px solid #808080; border-right: 1px solid #808080; padding-top: 0.07in; padding-bottom: 0in; padding-left: 0.07in; padding-right: 0.07in">
+			<p class="western" align="left" style="border-top: none; border-bottom: none; border-left: none; border-right: 1px solid #000000; padding: 0in; orphans: 0; widows: 0">
+			Cosecant of argument in degrees</p>
+		</td>
+	</tr>
+	<tr valign="top">
+		<td width="55" style="border-top: 1px solid #808080; border-bottom: none; border-left: 1px solid #808080; border-right: 1px solid #808080; padding-top: 0.07in; padding-bottom: 0in; padding-left: 0.07in; padding-right: 0.07in">
+			<p class="western" align="left" style="border: none; padding: 0in; orphans: 0; widows: 0">
+			<a href="https://es.mathworks.com/help/matlab/ref/acsc.html"><font color="#1155cc"><u>acsc</u></font></a></p>
+		</td>
+		<td width="378" style="border-top: 1px solid #808080; border-bottom: none; border-left: 1px solid #808080; border-right: 1px solid #808080; padding-top: 0.07in; padding-bottom: 0in; padding-left: 0.07in; padding-right: 0.07in">
+			<p class="western" align="left" style="border-top: none; border-bottom: none; border-left: none; border-right: 1px solid #000000; padding: 0in; orphans: 0; widows: 0">
+			Inverse cosecant in radians</p>
+		</td>
+	</tr>
+	<tr valign="top">
+		<td width="55" style="border-top: 1px solid #808080; border-bottom: none; border-left: 1px solid #808080; border-right: 1px solid #808080; padding-top: 0.07in; padding-bottom: 0in; padding-left: 0.07in; padding-right: 0.07in">
+			<p class="western" align="left" style="border: none; padding: 0in; orphans: 0; widows: 0">
+			<a href="https://es.mathworks.com/help/matlab/ref/acscd.html"><font color="#1155cc"><u>acscd</u></font></a></p>
+		</td>
+		<td width="378" style="border-top: 1px solid #808080; border-bottom: none; border-left: 1px solid #808080; border-right: 1px solid #808080; padding-top: 0.07in; padding-bottom: 0in; padding-left: 0.07in; padding-right: 0.07in">
+			<p class="western" align="left" style="border-top: none; border-bottom: none; border-left: none; border-right: 1px solid #000000; padding: 0in; orphans: 0; widows: 0">
+			Inverse cosecant in degrees</p>
+		</td>
+	</tr>
+	<tr valign="top">
+		<td width="55" style="border-top: 1px solid #808080; border-bottom: none; border-left: 1px solid #808080; border-right: 1px solid #808080; padding-top: 0.07in; padding-bottom: 0in; padding-left: 0.07in; padding-right: 0.07in">
+			<p class="western" align="left" style="border: none; padding: 0in; orphans: 0; widows: 0">
+			<a href="https://es.mathworks.com/help/matlab/ref/csch.html"><font color="#1155cc"><u>csch</u></font></a></p>
+		</td>
+		<td width="378" style="border-top: 1px solid #808080; border-bottom: none; border-left: 1px solid #808080; border-right: 1px solid #808080; padding-top: 0.07in; padding-bottom: 0in; padding-left: 0.07in; padding-right: 0.07in">
+			<p class="western" align="left" style="border-top: none; border-bottom: none; border-left: none; border-right: 1px solid #000000; padding: 0in; orphans: 0; widows: 0">
+			Hyperbolic cosecant</p>
+		</td>
+	</tr>
+	<tr valign="top">
+		<td width="55" style="border-top: 1px solid #808080; border-bottom: none; border-left: 1px solid #808080; border-right: 1px solid #808080; padding-top: 0.07in; padding-bottom: 0in; padding-left: 0.07in; padding-right: 0.07in">
+			<p class="western" align="left" style="border: none; padding: 0in; orphans: 0; widows: 0">
+			<a href="https://es.mathworks.com/help/matlab/ref/acsch.html"><font color="#1155cc"><u>acsch</u></font></a></p>
+		</td>
+		<td width="378" style="border-top: 1px solid #808080; border-bottom: none; border-left: 1px solid #808080; border-right: 1px solid #808080; padding-top: 0.07in; padding-bottom: 0in; padding-left: 0.07in; padding-right: 0.07in">
+			<p class="western" align="left" style="border-top: none; border-bottom: none; border-left: none; border-right: 1px solid #000000; padding: 0in; orphans: 0; widows: 0">
+			Inverse hyperbolic cosecant</p>
+		</td>
+	</tr>
+</table>
+<p class="western" style="margin-bottom: 0in; border: none; padding: 0in; font-style: normal; font-weight: normal; line-height: 115%; text-decoration: none">
+<br/>
+
+</p>
+<table width="452" cellpadding="7" cellspacing="0">
+	<col width="86">
+	<col width="336">
+	<tr valign="top">
+		<td width="86" style="border-top: 1px solid #808080; border-bottom: none; border-left: 1px solid #808080; border-right: 1px solid #808080; padding-top: 0.07in; padding-bottom: 0in; padding-left: 0.07in; padding-right: 0.07in">
+			<p class="western" align="left" style="border: none; padding: 0in; orphans: 0; widows: 0">
+			<a href="https://es.mathworks.com/help/matlab/ref/sec.html"><font color="#1155cc"><u>sec</u></font></a></p>
+		</td>
+		<td width="336" style="border-top: 1px solid #808080; border-bottom: none; border-left: 1px solid #808080; border-right: 1px solid #808080; padding-top: 0.07in; padding-bottom: 0in; padding-left: 0.07in; padding-right: 0.07in">
+			<p class="western" align="left" style="border-top: none; border-bottom: none; border-left: none; border-right: 1px solid #000000; padding: 0in; orphans: 0; widows: 0">
+			Secant of angle in radians</p>
+		</td>
+	</tr>
+	<tr valign="top">
+		<td width="86" style="border-top: 1px solid #808080; border-bottom: none; border-left: 1px solid #808080; border-right: 1px solid #808080; padding-top: 0.07in; padding-bottom: 0in; padding-left: 0.07in; padding-right: 0.07in">
+			<p class="western" align="left" style="border: none; padding: 0in; orphans: 0; widows: 0">
+			<a href="https://es.mathworks.com/help/matlab/ref/secd.html"><font color="#1155cc"><u>secd</u></font></a></p>
+		</td>
+		<td width="336" style="border-top: 1px solid #808080; border-bottom: none; border-left: 1px solid #808080; border-right: 1px solid #808080; padding-top: 0.07in; padding-bottom: 0in; padding-left: 0.07in; padding-right: 0.07in">
+			<p class="western" align="left" style="border-top: none; border-bottom: none; border-left: none; border-right: 1px solid #000000; padding: 0in; orphans: 0; widows: 0">
+			Secant of argument in degrees</p>
+		</td>
+	</tr>
+	<tr valign="top">
+		<td width="86" style="border-top: 1px solid #808080; border-bottom: none; border-left: 1px solid #808080; border-right: 1px solid #808080; padding-top: 0.07in; padding-bottom: 0in; padding-left: 0.07in; padding-right: 0.07in">
+			<p class="western" align="left" style="border: none; padding: 0in; orphans: 0; widows: 0">
+			<a href="https://es.mathworks.com/help/matlab/ref/asec.html"><font color="#1155cc"><u>asec</u></font></a></p>
+		</td>
+		<td width="336" style="border-top: 1px solid #808080; border-bottom: none; border-left: 1px solid #808080; border-right: 1px solid #808080; padding-top: 0.07in; padding-bottom: 0in; padding-left: 0.07in; padding-right: 0.07in">
+			<p class="western" align="left" style="border-top: none; border-bottom: none; border-left: none; border-right: 1px solid #000000; padding: 0in; orphans: 0; widows: 0">
+			Inverse secant in radians</p>
+		</td>
+	</tr>
+	<tr valign="top">
+		<td width="86" style="border-top: 1px solid #808080; border-bottom: none; border-left: 1px solid #808080; border-right: 1px solid #808080; padding-top: 0.07in; padding-bottom: 0in; padding-left: 0.07in; padding-right: 0.07in">
+			<p class="western" align="left" style="border: none; padding: 0in; orphans: 0; widows: 0">
+			<a href="https://es.mathworks.com/help/matlab/ref/asecd.html"><font color="#1155cc"><u>asecd</u></font></a></p>
+		</td>
+		<td width="336" style="border-top: 1px solid #808080; border-bottom: none; border-left: 1px solid #808080; border-right: 1px solid #808080; padding-top: 0.07in; padding-bottom: 0in; padding-left: 0.07in; padding-right: 0.07in">
+			<p class="western" align="left" style="border-top: none; border-bottom: none; border-left: none; border-right: 1px solid #000000; padding: 0in; orphans: 0; widows: 0">
+			Inverse secant in degrees</p>
+		</td>
+	</tr>
+	<tr valign="top">
+		<td width="86" style="border-top: 1px solid #808080; border-bottom: none; border-left: 1px solid #808080; border-right: 1px solid #808080; padding-top: 0.07in; padding-bottom: 0in; padding-left: 0.07in; padding-right: 0.07in">
+			<p class="western" align="left" style="border: none; padding: 0in; orphans: 0; widows: 0">
+			<a href="https://es.mathworks.com/help/matlab/ref/sech.html"><font color="#1155cc"><u>sech</u></font></a></p>
+		</td>
+		<td width="336" style="border-top: 1px solid #808080; border-bottom: none; border-left: 1px solid #808080; border-right: 1px solid #808080; padding-top: 0.07in; padding-bottom: 0in; padding-left: 0.07in; padding-right: 0.07in">
+			<p class="western" align="left" style="border-top: none; border-bottom: none; border-left: none; border-right: 1px solid #000000; padding: 0in; orphans: 0; widows: 0">
+			Hyperbolic secant</p>
+		</td>
+	</tr>
+	<tr valign="top">
+		<td width="86" style="border-top: 1px solid #808080; border-bottom: none; border-left: 1px solid #808080; border-right: 1px solid #808080; padding-top: 0.07in; padding-bottom: 0in; padding-left: 0.07in; padding-right: 0.07in">
+			<p class="western" align="left" style="border: none; padding: 0in; orphans: 0; widows: 0">
+			<a href="https://es.mathworks.com/help/matlab/ref/asech.html"><font color="#1155cc"><u>asech</u></font></a></p>
+		</td>
+		<td width="336" style="border-top: 1px solid #808080; border-bottom: none; border-left: 1px solid #808080; border-right: 1px solid #808080; padding-top: 0.07in; padding-bottom: 0in; padding-left: 0.07in; padding-right: 0.07in">
+			<p class="western" align="left" style="border-top: none; border-bottom: none; border-left: none; border-right: 1px solid #000000; padding: 0in; orphans: 0; widows: 0">
+			Inverse hyperbolic secant</p>
+		</td>
+	</tr>
+</table>
+<p class="western" style="margin-bottom: 0in; border: none; padding: 0in; font-style: normal; font-weight: normal; line-height: 115%; text-decoration: none">
+<br/>
+
+</p>
+<table width="505" cellpadding="7" cellspacing="0">
+	<col width="64">
+	<col width="411">
+	<tr valign="top">
+		<td width="64" style="border-top: 1px solid #808080; border-bottom: none; border-left: 1px solid #808080; border-right: 1px solid #808080; padding-top: 0.07in; padding-bottom: 0in; padding-left: 0.07in; padding-right: 0.07in">
+			<p class="western" align="left" style="border: none; padding: 0in; orphans: 0; widows: 0">
+			<a href="https://es.mathworks.com/help/matlab/ref/cot.html"><font color="#1155cc"><u>cot</u></font></a></p>
+		</td>
+		<td width="411" style="border-top: 1px solid #808080; border-bottom: none; border-left: 1px solid #808080; border-right: 1px solid #808080; padding-top: 0.07in; padding-bottom: 0in; padding-left: 0.07in; padding-right: 0.07in">
+			<p class="western" align="left" style="border-top: none; border-bottom: none; border-left: none; border-right: 1px solid #000000; padding: 0in; orphans: 0; widows: 0">
+			Cotangent of angle in radians</p>
+		</td>
+	</tr>
+	<tr valign="top">
+		<td width="64" style="border-top: 1px solid #808080; border-bottom: none; border-left: 1px solid #808080; border-right: 1px solid #808080; padding-top: 0.07in; padding-bottom: 0in; padding-left: 0.07in; padding-right: 0.07in">
+			<p class="western" align="left" style="border: none; padding: 0in; orphans: 0; widows: 0">
+			<a href="https://es.mathworks.com/help/matlab/ref/cotd.html"><font color="#1155cc"><u>cotd</u></font></a></p>
+		</td>
+		<td width="411" style="border-top: 1px solid #808080; border-bottom: none; border-left: 1px solid #808080; border-right: 1px solid #808080; padding-top: 0.07in; padding-bottom: 0in; padding-left: 0.07in; padding-right: 0.07in">
+			<p class="western" align="left" style="border-top: none; border-bottom: none; border-left: none; border-right: 1px solid #000000; padding: 0in; orphans: 0; widows: 0">
+			Cotangent of argument in degrees</p>
+		</td>
+	</tr>
+	<tr valign="top">
+		<td width="64" style="border-top: 1px solid #808080; border-bottom: none; border-left: 1px solid #808080; border-right: 1px solid #808080; padding-top: 0.07in; padding-bottom: 0in; padding-left: 0.07in; padding-right: 0.07in">
+			<p class="western" align="left" style="border: none; padding: 0in; orphans: 0; widows: 0">
+			<a href="https://es.mathworks.com/help/matlab/ref/acot.html"><font color="#1155cc"><u>acot</u></font></a></p>
+		</td>
+		<td width="411" style="border-top: 1px solid #808080; border-bottom: none; border-left: 1px solid #808080; border-right: 1px solid #808080; padding-top: 0.07in; padding-bottom: 0in; padding-left: 0.07in; padding-right: 0.07in">
+			<p class="western" align="left" style="border-top: none; border-bottom: none; border-left: none; border-right: 1px solid #000000; padding: 0in; orphans: 0; widows: 0">
+			Inverse cotangent in radians</p>
+		</td>
+	</tr>
+	<tr valign="top">
+		<td width="64" style="border-top: 1px solid #808080; border-bottom: none; border-left: 1px solid #808080; border-right: 1px solid #808080; padding-top: 0.07in; padding-bottom: 0in; padding-left: 0.07in; padding-right: 0.07in">
+			<p class="western" align="left" style="border: none; padding: 0in; orphans: 0; widows: 0">
+			<a href="https://es.mathworks.com/help/matlab/ref/acotd.html"><font color="#1155cc"><u>acotd</u></font></a></p>
+		</td>
+		<td width="411" style="border-top: 1px solid #808080; border-bottom: none; border-left: 1px solid #808080; border-right: 1px solid #808080; padding-top: 0.07in; padding-bottom: 0in; padding-left: 0.07in; padding-right: 0.07in">
+			<p class="western" align="left" style="border-top: none; border-bottom: none; border-left: none; border-right: 1px solid #000000; padding: 0in; orphans: 0; widows: 0">
+			Inverse cotangent in degrees</p>
+		</td>
+	</tr>
+	<tr valign="top">
+		<td width="64" style="border-top: 1px solid #808080; border-bottom: none; border-left: 1px solid #808080; border-right: 1px solid #808080; padding-top: 0.07in; padding-bottom: 0in; padding-left: 0.07in; padding-right: 0.07in">
+			<p class="western" align="left" style="border: none; padding: 0in; orphans: 0; widows: 0">
+			<a href="https://es.mathworks.com/help/matlab/ref/coth.html"><font color="#1155cc"><u>coth</u></font></a></p>
+		</td>
+		<td width="411" style="border-top: 1px solid #808080; border-bottom: none; border-left: 1px solid #808080; border-right: 1px solid #808080; padding-top: 0.07in; padding-bottom: 0in; padding-left: 0.07in; padding-right: 0.07in">
+			<p class="western" align="left" style="border-top: none; border-bottom: none; border-left: none; border-right: 1px solid #000000; padding: 0in; orphans: 0; widows: 0">
+			Hyperbolic cotangent</p>
+		</td>
+	</tr>
+	<tr valign="top">
+		<td width="64" style="border-top: 1px solid #808080; border-bottom: none; border-left: 1px solid #808080; border-right: 1px solid #808080; padding-top: 0.07in; padding-bottom: 0in; padding-left: 0.07in; padding-right: 0.07in">
+			<p class="western" align="left" style="border: none; padding: 0in; orphans: 0; widows: 0">
+			<a href="https://es.mathworks.com/help/matlab/ref/acoth.html"><font color="#1155cc"><u>acoth</u></font></a></p>
+		</td>
+		<td width="411" style="border-top: 1px solid #808080; border-bottom: none; border-left: 1px solid #808080; border-right: 1px solid #808080; padding-top: 0.07in; padding-bottom: 0in; padding-left: 0.07in; padding-right: 0.07in">
+			<p class="western" align="left" style="border-top: none; border-bottom: none; border-left: none; border-right: 1px solid #000000; padding: 0in; orphans: 0; widows: 0">
+			Inverse hyperbolic cotangent</p>
+		</td>
+	</tr>
+</table>
+<p class="western" style="margin-bottom: 0in; border: none; padding: 0in; font-style: normal; font-weight: normal; line-height: 115%; text-decoration: none">
+<br/>
+
+</p>
+<table width="580" cellpadding="7" cellspacing="0">
+	<col width="68">
+	<col width="482">
+	<tr valign="top">
+		<td width="68" style="border-top: 1px solid #808080; border-bottom: none; border-left: 1px solid #808080; border-right: 1px solid #808080; padding-top: 0.07in; padding-bottom: 0in; padding-left: 0.07in; padding-right: 0.07in">
+			<p class="western" align="left" style="border: none; padding: 0in; orphans: 0; widows: 0">
+			<a href="https://es.mathworks.com/help/matlab/ref/hypot.html"><font color="#1155cc"><u>hypot</u></font></a></p>
+		</td>
+		<td width="482" style="border-top: 1px solid #808080; border-bottom: none; border-left: 1px solid #808080; border-right: 1px solid #808080; padding-top: 0.07in; padding-bottom: 0in; padding-left: 0.07in; padding-right: 0.07in">
+			<p class="western" align="left" style="border-top: none; border-bottom: none; border-left: none; border-right: 1px solid #000000; padding: 0in; orphans: 0; widows: 0">
+			Square root of sum of squares (hypotenuse)</p>
+		</td>
+	</tr>
+</table>
+<p class="western" style="margin-bottom: 0in; border: none; padding: 0in; font-style: normal; font-weight: normal; line-height: 115%; text-decoration: none">
+<br/>
+
+</p>
+<table width="475" cellpadding="7" cellspacing="0">
+	<col width="76">
+	<col width="369">
+	<tr valign="top">
+		<td width="76" style="border-top: 1px solid #808080; border-bottom: none; border-left: 1px solid #808080; border-right: 1px solid #808080; padding-top: 0.07in; padding-bottom: 0in; padding-left: 0.07in; padding-right: 0.07in">
+			<p class="western" align="left" style="border: none; padding: 0in; orphans: 0; widows: 0">
+			<font color="#1155cc"><u><a href="https://es.mathworks.com/help/matlab/ref/deg2rad.html">deg</a><a href="https://es.mathworks.com/help/matlab/ref/deg2rad.html">2</a><a href="https://es.mathworks.com/help/matlab/ref/deg2rad.html">rad</a></u></font></p>
+		</td>
+		<td width="369" style="border-top: 1px solid #808080; border-bottom: none; border-left: 1px solid #808080; border-right: 1px solid #808080; padding-top: 0.07in; padding-bottom: 0in; padding-left: 0.07in; padding-right: 0.07in">
+			<p class="western" align="left" style="border-top: none; border-bottom: none; border-left: none; border-right: 1px solid #000000; padding: 0in; orphans: 0; widows: 0">
+			Convert angle from degrees to radians</p>
+		</td>
+	</tr>
+	<tr valign="top">
+		<td width="76" style="border-top: 1px solid #808080; border-bottom: none; border-left: 1px solid #808080; border-right: 1px solid #808080; padding-top: 0.07in; padding-bottom: 0in; padding-left: 0.07in; padding-right: 0.07in">
+			<p class="western" align="left" style="border: none; padding: 0in; orphans: 0; widows: 0">
+			<font color="#1155cc"><u><a href="https://es.mathworks.com/help/matlab/ref/rad2deg.html">rad</a><a href="https://es.mathworks.com/help/matlab/ref/rad2deg.html">2</a><a href="https://es.mathworks.com/help/matlab/ref/rad2deg.html">deg</a></u></font></p>
+		</td>
+		<td width="369" style="border-top: 1px solid #808080; border-bottom: none; border-left: 1px solid #808080; border-right: 1px solid #808080; padding-top: 0.07in; padding-bottom: 0in; padding-left: 0.07in; padding-right: 0.07in">
+			<p class="western" align="left" style="border-top: none; border-bottom: none; border-left: none; border-right: 1px solid #000000; padding: 0in; orphans: 0; widows: 0">
+			Convert angle from radians to degrees</p>
+		</td>
+	</tr>
+</table>
+<p class="western" style="margin-bottom: 0in; border: none; padding: 0in; font-style: normal; font-weight: normal; line-height: 115%; text-decoration: none">
+<br/>
+
+</p>
+<p class="western" style="margin-bottom: 0in; border: none; padding: 0in; font-style: normal; font-weight: normal; line-height: 115%; text-decoration: none">
+<br/>
+
+</p>
+<p class="western" style="margin-bottom: 0in; border: none; padding: 0in; font-style: normal; font-weight: normal; line-height: 115%; text-decoration: none">
+<br/>
+
+</p>
+<p class="western" style="margin-bottom: 0in; border: none; padding: 0in; line-height: 115%">
+<br/>
+
+</p>
+</body>
+</html>
